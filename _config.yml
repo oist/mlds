@@ -43,6 +43,7 @@ highlight_authors:
   - Ayoub Rhim
   - Mohammad Taha Fakharian
   - Haruka Eshima
+  - Riku Green
 
 defaults:
   - scope: { path: "", type: posts }

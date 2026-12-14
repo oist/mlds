@@ -10,7 +10,7 @@
       photo: makoto-yamada.jpg
       url: https://groups.oist.jp/mlds/makoto-yamada
     - name: Mohammad Sabokrou
-      role: Researcher
+      role: Visiting Researcher
       topic: Trustworthy ML
       photo: mohammad-sabokrou.jpg
       url: https://sabokrou.github.io/
@@ -19,6 +19,11 @@
       topic: Deep Learning
       photo: yao-hung-hubert-tsai.jpg
       url: https://yaohungt.github.io/
+    - name: Riku Green
+      role: Researcher
+      topic: Time-series Forecasting
+      photo: riku-green.jpg
+      url: https://scholar.google.com/citations?user=_uumqOUAAAAJ&hl=en
 
 - group: Ph.D. students
   people:
