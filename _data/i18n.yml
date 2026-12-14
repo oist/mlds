@@ -39,7 +39,8 @@ en:
   journal: Journal
   preprint: Preprint
   no_match: No publications match.
-  news_note: ""
+  older: Older
+  newer: Newer
   footer_lines:
     - Machine Learning and Data Science Unit
     - Okinawa Institute of Science and Technology Graduate University
@@ -86,7 +87,8 @@ ja:
   journal: 論文誌
   preprint: プレプリント
   no_match: 該当する論文はありません。
-  news_note: ニュース記事は英語のみで掲載しています。
+  older: 前の記事
+  newer: 次の記事
   footer_lines:
     - 機械学習とデータ科学ユニット
     - 沖縄科学技術大学院大学（OIST）
@@ -113,3 +115,7 @@ ja_terms:
   Students / part-time students / visiting students: 学生・非常勤・訪問学生
   Interns: インターン
   Current focus: 現在の重点テーマ
+  Accepted papers: 論文採択
+  Workshop: イベント
+  Member: メンバー
+  Intern: インターン

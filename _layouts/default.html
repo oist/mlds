@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/img/logos/favicon-192.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/logos/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  {% feed_meta %}
+  <link rel="alternate" type="application/atom+xml" title="{{ t.short_title }} — {{ t.news }}" href="{% if lang == 'ja' %}{{ '/ja/feed.xml' | relative_url }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}">
 </head>
 <body class="lang-{{ lang }}">
   <a class="skip-link" href="#main">{{ t.skip }}</a>

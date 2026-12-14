@@ -1,6 +1,5 @@
-{% include lang.html %}
-{% if t.news_note != "" %}<p class="muted">{{ t.news_note }}</p>{% endif %}
-{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% include lang.html %}{% include lang-posts.html %}
+{% assign years = lang_posts | group_by_exp: "p", "p.date | date: '%Y'" %}
 {% for y in years %}
 <h2 class="year-head">{{ y.name }}</h2>
 <ul class="news-list">

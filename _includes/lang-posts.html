@@ -1,0 +1,1 @@
+{% comment %}Sets `lang_posts`: the news posts in the current language (Japanese posts live in ja/_posts/).{% endcomment %}{% assign _l = page.lang | default: 'en' %}{% if _l == 'ja' %}{% assign lang_posts = site.posts | where: "lang", "ja" %}{% else %}{% assign lang_posts = site.posts | where_exp: "p", "p.lang != 'ja'" %}{% endif %}

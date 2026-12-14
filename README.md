@@ -8,7 +8,7 @@ It is a [Jekyll](https://jekyllrb.com/) site built and deployed by GitHub Pages
 
 | What | Where | How |
 |---|---|---|
-| News | `_posts/` | Add `YYYY-MM-DD-short-title.md` (copy an existing post). |
+| News | `_posts/` (English) and `ja/_posts/` (Japanese) | Add `YYYY-MM-DD-short-title.md` to both folders, with the **same file name** (copy an existing post). |
 | Members | `_data/members.yml` | Add or edit an entry; put the photo (square, ~480px) in `assets/img/members/`. |
 | Interns, visitors, alumni | `_data/alumni.yml` | Add a line `- { name: ..., note: "...", url: "..." }`. |
 | Publications | `_bibliography/papers.bib` | Add a BibTeX entry. The list is regenerated on every build. |
@@ -39,9 +39,13 @@ header has a 日本語 / English switch that goes to the same page in the other 
 - **Shared automatically:** members, alumni, publications, project people and collaborators,
   and news. Edit them once and both languages update.
 - **Written twice:** the text of the home page (`index.html` / `ja/index.html`),
-  Join us, Contact and each project (`_projects/<name>.md` / `ja/projects/<name>.md`).
-  When you change one, update the other too.
-- **News posts are English only.** The Japanese news page lists them with a short note.
+  Join us, Contact, each project (`_projects/<name>.md` / `ja/projects/<name>.md`) and
+  each news post (`_posts/<file>` / `ja/_posts/<file>`). When you change one, update the other too.
+- **News:** a Japanese post with the same file name as an English one becomes its
+  translation (`/ja/2025/01/23/...`), and the 日本語 / English switch links the two. Each
+  language has its own news list and feed (`/feed.xml`, `/ja/feed.xml`). Keep the
+  `categories` in English (Accepted papers, Workshop, Member, Intern); they are shown in
+  Japanese automatically.
 - Japanese names of member groups and roles (e.g. Ph.D. student → 博士課程学生) are in
   `_data/i18n.yml` under `ja_terms`; add a line there when you introduce a new role.
 

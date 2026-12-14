@@ -1,17 +1,22 @@
 ---
 layout: default
 ---
+{% include lang.html %}{% include lang-posts.html %}
+{% assign news_url = t.nav[1].url %}
+{% comment %}Older / newer post in the same language.{% endcomment %}
+{% assign newer = nil %}{% assign older = nil %}
+{% for p in lang_posts %}{% if p.url == page.url %}{% assign i_newer = forloop.index0 | minus: 1 %}{% assign i_older = forloop.index0 | plus: 1 %}{% if forloop.first == false %}{% assign newer = lang_posts[i_newer] %}{% endif %}{% assign older = lang_posts[i_older] %}{% break %}{% endif %}{% endfor %}
 <header class="page-header">
   <div class="container narrow">
-    <p class="eyebrow"><a href="{{ '/news/' | relative_url }}">News</a>{% for c in page.categories %} · {{ c }}{% endfor %}</p>
+    <p class="eyebrow"><a href="{{ news_url | relative_url }}">{{ t.news }}</a>{% for c in page.categories %}{% if c != 'ja' %} · {% include tr.html text=c %}{% endif %}{% endfor %}</p>
     <h1>{{ page.title }}</h1>
-    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: t.date_format }}</time></p>
   </div>
 </header>
 <article class="container narrow page-body prose">
   {{ content }}
   <nav class="post-nav">
-    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>Older</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+    {% if older %}<a class="prev" href="{{ older.url | relative_url }}"><span>{{ t.older }}</span>{{ older.title }}</a>{% else %}<span></span>{% endif %}
+    {% if newer %}<a class="next" href="{{ newer.url | relative_url }}"><span>{{ t.newer }}</span>{{ newer.title }}</a>{% endif %}
   </nav>
 </article>

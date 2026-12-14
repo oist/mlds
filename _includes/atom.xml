@@ -1,0 +1,19 @@
+{%- assign lang = page.lang | default: 'en' -%}{%- assign t = site.data.i18n[lang] -%}{%- if lang == 'ja' -%}{%- assign lang_posts = site.posts | where: "lang", "ja" -%}{%- else -%}{%- assign lang_posts = site.posts | where_exp: "p", "p.lang != 'ja'" -%}{%- endif -%}<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ lang }}">
+  <title>{{ t.short_title }} — {{ t.site_title }}</title>
+  <link href="{{ page.url | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ t.home | absolute_url }}" rel="alternate" type="text/html" hreflang="{{ lang }}"/>
+  <id>{{ page.url | absolute_url | xml_escape }}</id>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  {% for post in lang_posts limit: 20 %}
+  <entry xml:lang="{{ lang }}">
+    <title type="html">{{ post.title | smartify | strip_html | normalize_whitespace | xml_escape }}</title>
+    <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+    <published>{{ post.date | date_to_xmlschema }}</published>
+    <updated>{{ post.date | date_to_xmlschema }}</updated>
+    <id>{{ post.url | absolute_url | xml_escape }}</id>
+    <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}"><![CDATA[{{ post.content | strip }}]]></content>
+    {% for c in post.categories %}{% if c != 'ja' %}<category term="{{ c | xml_escape }}"/>{% endif %}{% endfor %}
+  </entry>
+  {% endfor %}
+</feed>

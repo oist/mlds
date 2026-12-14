@@ -1,8 +1,9 @@
 {% include lang.html %}
+{% assign _cat = include.post.categories | where_exp: "c", "c != 'ja'" | first %}
 <li class="news-item">
   <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: t.date_format }}</time>
   <div>
     <a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
-    {% if include.post.categories.size > 0 %}<span class="tag">{{ include.post.categories | first }}</span>{% endif %}
+    {% if _cat %}<span class="tag">{% include tr.html text=_cat %}</span>{% endif %}
   </div>
 </li>

@@ -22,7 +22,6 @@ kramdown:
   hard_wrap: false
 
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
 
 # Menus and interface text for English and Japanese are in _data/i18n.yml.
@@ -45,6 +44,8 @@ collections:
     permalink: /projects/:name/
 
 defaults:
+  - scope: { path: "ja", type: posts }
+    values: { lang: ja, layout: post, permalink: "/ja/:year/:month/:day/:title/" }
   - scope: { path: "ja" }
     values: { lang: ja }
   - scope: { path: "", type: projects }
