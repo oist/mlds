@@ -5,7 +5,7 @@ permalink: /contact/
 <div class="contact-grid">
   <div class="prose">
     <h2>E-mail</h2>
-    <p class="big">mlds (at) oist.jp</p>
+    <p class="big">makoto.yamada (at) oist.jp</p>
     <h2>Address</h2>
     <p>Machine Learning and Data Science Unit<br>
     Okinawa Institute of Science and Technology Graduate University<br>

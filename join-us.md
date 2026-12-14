@@ -30,6 +30,6 @@ Please apply directly to [OIST’s research internship program](https://admissio
 
 ## Researchers (postdoc, staff scientist, JSPS or self-funded)
 
-We can also host JSPS postdoctoral researchers who already have experience with top-conference papers (NeurIPS / ICML / ICLR / AISTATS). If you are interested, please contact us at **mlds (at) oist.jp**.
+We can also host JSPS postdoctoral researchers who already have experience with top-conference papers (NeurIPS / ICML / ICLR / AISTATS). If you are interested, please contact us at **makoto.yamada (at) oist.jp**.
 
 </div>
