@@ -5,6 +5,9 @@ No third-party packages are needed. Run from the repository root:
 
     python3 scripts/bib2json.py
 
+Optional field `projects = {jepa, distributed-optimization}` links an entry to
+the project pages in _projects/ (use the page's file name without .md).
+
 The GitHub Actions workflow runs this before every build, so editing the
 .bib file is enough; committing the regenerated JSON keeps local previews
 in sync.
@@ -157,6 +160,7 @@ def main():
             "note": delatex(f.get("note", "")),
             "year": int(re.sub(r"\D", "", f.get("year", "0")) or 0),
             "url": url,
+            "projects": [t.strip() for t in re.split(r"[,;]", f.get("projects", "")) if t.strip()],
             "order": order,
         })
     # newest first; within a year keep the order of the .bib file

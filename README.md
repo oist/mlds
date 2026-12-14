@@ -12,6 +12,10 @@ It is a [Jekyll](https://jekyllrb.com/) site built and deployed by GitHub Pages
 | Members | `_data/members.yml` | Add or edit an entry; put the photo (square, ~480px) in `assets/img/members/`. |
 | Interns, visitors, alumni | `_data/alumni.yml` | Add a line `- { name: ..., note: "...", url: "..." }`. |
 | Publications | `_bibliography/papers.bib` | Add a BibTeX entry. The list is regenerated on every build. |
+| Projects | `_projects/` | One Markdown file per project (copy an existing one). `order` sets the position, `status: Current focus` adds a badge. |
+| Collaborators on a project | `_projects/<name>.md` → `collaborators` | Add `- { name: "...", affiliation: "Unit name, OIST", url: "..." }`. |
+| Who works on a project | `_data/members.yml` → `projects: [...]` | Use the project file names (e.g. `jepa`). |
+| Papers on a project | `_bibliography/papers.bib` → `projects = {jepa, ml-theory}` | The project page lists these papers automatically. |
 | About / Join us / Contact | `index.html`, `join-us.md`, `contact.md` | Edit the text directly. |
 | Menu | `_config.yml` → `navigation` | |
 | Bold names in publications | `_config.yml` → `highlight_authors` | Must match the author name as written in the .bib. |
@@ -26,6 +30,24 @@ categories: [Accepted papers]   # or Intern, Member, Workshop
 ---
 Text in Markdown. **Bold**, *italic*, [links](https://example.com), lists, ...
 ```
+
+### Projects
+
+Each file in `_projects/` becomes a page at `/projects/<file name>/`. A project page shows,
+automatically and in this order: the text of the file, the unit members whose
+`projects` list contains the project, the `collaborators` listed in the file, and the papers
+whose BibTeX `projects` field contains the project.
+
+People outside the unit (for example collaborators in other OIST units) are added in the
+project file itself:
+
+```yaml
+collaborators:
+  - { name: "Jane Doe", affiliation: "Example Unit, OIST", url: "https://groups.oist.jp/..." }
+```
+
+Collaborators can also edit their entry themselves: on GitHub, open the project file, click
+the pencil icon and propose the change as a pull request. A unit member then merges it.
 
 ### Publications
 

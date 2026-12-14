@@ -28,6 +28,7 @@ plugins:
 navigation:
   - { title: About, url: / }
   - { title: News, url: /news/ }
+  - { title: Projects, url: /projects/ }
   - { title: Members, url: /members/ }
   - { title: Publications, url: /publication/ }
   - { title: Join us, url: /join-us/ }
@@ -45,7 +46,14 @@ highlight_authors:
   - Haruka Eshima
   - Riku Green
 
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }

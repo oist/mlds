@@ -1,0 +1,12 @@
+{% assign m = include.person %}
+<li class="person">
+  {% if m.photo %}
+    <img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy" width="160" height="160">
+  {% else %}
+    {% assign parts = m.name | split: ' ' %}
+    <div class="avatar" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+  {% endif %}
+  <h3>{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+  <p class="role">{{ m.role }}</p>
+  {% if m.topic %}<p class="topic">{{ m.topic }}</p>{% endif %}
+</li>

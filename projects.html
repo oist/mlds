@@ -1,0 +1,20 @@
+---
+title: Projects
+permalink: /projects/
+lead: What we are working on. Each page describes the questions we ask, the people involved and our papers on the topic.
+---
+{% assign projects = site.projects | sort: "order" %}
+<ul class="project-grid">
+  {% for pr in projects %}
+  {% assign key = pr.slug %}
+  {% assign n = site.data.publications | where_exp: "p", "p.projects contains key" %}
+  <li>
+    <a class="project-card" href="{{ pr.url | relative_url }}">
+      {% if pr.status %}<span class="status">{{ pr.status }}</span>{% endif %}
+      <strong>{{ pr.title }}</strong>
+      <span class="summary">{{ pr.summary }}</span>
+      <span class="meta">{% if n.size > 0 %}{{ n.size }} paper{% if n.size > 1 %}s{% endif %}{% else %}New direction{% endif %} →</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
