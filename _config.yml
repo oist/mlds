@@ -25,14 +25,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-navigation:
-  - { title: About, url: / }
-  - { title: News, url: /news/ }
-  - { title: Projects, url: /projects/ }
-  - { title: Members, url: /members/ }
-  - { title: Publications, url: /publication/ }
-  - { title: Join us, url: /join-us/ }
-  - { title: Contact, url: /contact/ }
+# Menus and interface text for English and Japanese are in _data/i18n.yml.
 
 # Names highlighted in the publication list (current and former unit members).
 highlight_authors:
@@ -52,6 +45,8 @@ collections:
     permalink: /projects/:name/
 
 defaults:
+  - scope: { path: "ja" }
+    values: { lang: ja }
   - scope: { path: "", type: projects }
     values: { layout: project }
   - scope: { path: "", type: posts }

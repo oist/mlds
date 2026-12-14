@@ -1,13 +1,14 @@
+{% include lang.html %}
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <img class="footer-logo" src="{{ '/assets/img/logos/oist-compact.png' | relative_url }}" alt="Okinawa Institute of Science and Technology" width="280">
-      <p>Machine Learning and Data Science Unit<br>Okinawa Institute of Science and Technology Graduate University<br>1919-1 Tancha, Onna-son, Kunigami-gun, Okinawa 904-0495, Japan</p>
+      <img class="footer-logo" src="{{ '/assets/img/logos/oist-compact.png' | relative_url }}" alt="{{ t.institute }}" width="280">
+      <p>{{ t.footer_lines | join: '<br>' }}</p>
     </div>
     <div class="footer-links">
-      {% for item in site.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}
+      {% for item in t.nav %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </div>
   </div>
-  <div class="container copyright">© {{ 'now' | date: "%Y" }} OIST Machine Learning and Data Science Unit · E-mail: {{ site.email }}</div>
+  <div class="container copyright">© {{ 'now' | date: "%Y" }} {{ t.copyright }} · {{ t.email_label }}: {{ site.email }}</div>
 </footer>

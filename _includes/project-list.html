@@ -1,0 +1,2 @@
+{% comment %}Sets `project_list`: the project pages in the current language, sorted by `order`.
+English pages are the _projects collection; Japanese pages live in ja/projects/ with `project:` set.{% endcomment %}{% assign _l = page.lang | default: 'en' %}{% if _l == 'ja' %}{% assign project_list = site.pages | where: "lang", "ja" | where_exp: "p", "p.project" | sort: "order" %}{% else %}{% assign project_list = site.projects | sort: "order" %}{% endif %}

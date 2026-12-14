@@ -1,0 +1,5 @@
+{% comment %}
+  Sets alt_url: the same page in the other language. English pages at /x/ have a
+  Japanese twin at /ja/x/. News posts are English only, so they point to the
+  Japanese news list. A page can override this with `alt_url:` in its front matter.
+{% endcomment %}{% assign _l = page.lang | default: 'en' %}{% assign alt_exact = true %}{% if page.alt_url %}{% assign alt_url = page.alt_url %}{% elsif _l == 'ja' %}{% assign alt_url = page.url | remove_first: '/ja' %}{% if alt_url == '' %}{% assign alt_url = '/' %}{% endif %}{% elsif page.layout == 'post' %}{% assign alt_url = '/ja/news/' %}{% assign alt_exact = false %}{% else %}{% assign alt_url = '/ja' | append: page.url %}{% endif %}

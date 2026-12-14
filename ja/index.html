@@ -1,0 +1,54 @@
+---
+layout: default
+title: ホーム
+permalink: /ja/
+---
+<section class="hero" style="--hero: url('{{ '/assets/img/hero.jpg' | relative_url }}')">
+  <div class="container hero-inner">
+    <p class="eyebrow">沖縄科学技術大学院大学（OIST）</p>
+    <h1>機械学習と<br>データ科学ユニット</h1>
+    <p class="hero-lead">機械学習の基礎となるアルゴリズムを開発し、それを使って新しい科学的発見を目指しています。</p>
+    <div class="hero-actions">
+      <a class="button" href="{{ '/ja/join-us/' | relative_url }}">メンバー募集</a>
+      <a class="button ghost" href="{{ '/ja/publication/' | relative_url }}">業績一覧</a>
+    </div>
+  </div>
+</section>
+
+<section class="container section about">
+  <div class="about-text prose">
+    <h2>ユニットについて</h2>
+    <p>機械学習とデータ科学ユニット（MLDS）では、機械学習の基礎となるアルゴリズムの開発と、機械学習による重要な科学的課題の解決に取り組んでいます。</p>
+    <p>現在は特に、生データではなく抽象的な表現空間で予測することで学習する <strong>Joint Embedding Predictive Architecture（JEPA）</strong>や<strong>世界モデル（World Model）</strong>による自己教師あり学習、分散学習・連合学習などの<strong>分散最適化</strong>、そしてこれらの手法がなぜ・いつうまく働くのかを明らかにする<strong>機械学習理論</strong>に力を入れています。あわせて、最適輸送や信頼できる機械学習（Trustworthy ML）の研究、OIST の様々な分野の研究者と協力した科学のための機械学習にも取り組んでいます。</p>
+  </div>
+  <div class="topics-col">
+  <ul class="topics">
+    <li><a class="topic-link" href="{{ '/ja/projects/jepa/' | relative_url }}"><strong>Joint Embedding Predictive Architecture</strong><span>表現空間での予測による自己教師あり学習</span></a></li>
+    <li><a class="topic-link" href="{{ '/ja/projects/world-models/' | relative_url }}"><strong>世界モデル</strong><span>計画や推論のための、世界の予測モデルの学習</span></a></li>
+    <li><a class="topic-link" href="{{ '/ja/projects/distributed-optimization/' | relative_url }}"><strong>分散最適化</strong><span>分散学習・連合学習、通信効率、ビザンチン耐性</span></a></li>
+    <li><a class="topic-link" href="{{ '/ja/projects/ml-theory/' | relative_url }}"><strong>機械学習理論</strong><span>最適化理論、学習ダイナミクス、損失地形</span></a></li>
+    <li><a class="topic-link" href="{{ '/ja/projects/optimal-transport/' | relative_url }}"><strong>最適輸送</strong><span>Wasserstein 距離の高速計算と構造化表現</span></a></li>
+    <li><a class="topic-link" href="{{ '/ja/projects/trustworthy-ml/' | relative_url }}"><strong>信頼できる機械学習</strong><span>異常検知と敵対的頑健性</span></a></li>
+  </ul>
+  <p class="more topics-more"><a href="{{ '/ja/projects/' | relative_url }}">プロジェクト一覧 →</a></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="container facts">
+    <div><strong>OIST</strong><span>自然科学に強い、日本の国際的・学際的な研究機関の一員です。機械学習の基礎研究と、科学のための機械学習の両方に取り組めます。</span></div>
+    <div><strong>国際的なチーム</strong><span>メンバーも共同研究者も世界中から集まっています。</span></div>
+    <div><strong>トップ会議</strong><span>NeurIPS、ICML、ICLR、AISTATS、CVPR などで継続的に論文を発表しています。</span></div>
+    <div><strong>共同研究</strong><span>CMU、Oxford、UCL の研究者との共同研究に加え、企業とも積極的に連携しています。</span></div>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="section-head">
+    <h2>ニュース</h2>
+    <a class="more" href="{{ '/ja/news/' | relative_url }}">ニュース一覧 →</a>
+  </div>
+  <ul class="news-list">
+    {% for post in site.posts limit: 6 %}{% include news-item.html post=post %}{% endfor %}
+  </ul>
+</section>

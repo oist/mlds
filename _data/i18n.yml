@@ -1,0 +1,115 @@
+# Interface text for each language. Pages choose a language with `lang:` in
+# their front matter (everything under ja/ is Japanese by default).
+
+en:
+  home: /
+  site_title: Machine Learning and Data Science Unit
+  short_title: OIST MLDS
+  institute: Okinawa Institute of Science and Technology
+  nav:
+    - { title: About, url: / }
+    - { title: News, url: /news/ }
+    - { title: Projects, url: /projects/ }
+    - { title: Members, url: /members/ }
+    - { title: Publications, url: /publication/ }
+    - { title: Join us, url: /join-us/ }
+    - { title: Contact, url: /contact/ }
+  switch_label: 日本語
+  switch_lang: ja
+  skip: Skip to content
+  menu: Menu
+  news: News
+  all_news: All news →
+  projects: Projects
+  all_projects: All projects →
+  back_projects: ← All projects
+  people: People
+  collaborators: Collaborators
+  selected_publications: Selected publications
+  paper: paper
+  papers: papers
+  new_direction: New direction
+  current_visitors: Current interns and visitors
+  alumni: Alumni
+  search_placeholder: Search title, author or venue…
+  search_label: Search publications
+  filter_label: Filter by type
+  all: All
+  conference: Conference
+  journal: Journal
+  preprint: Preprint
+  no_match: No publications match.
+  news_note: ""
+  footer_lines:
+    - Machine Learning and Data Science Unit
+    - Okinawa Institute of Science and Technology Graduate University
+    - 1919-1 Tancha, Onna-son, Kunigami-gun, Okinawa 904-0495, Japan
+  copyright: OIST Machine Learning and Data Science Unit
+  email_label: E-mail
+  date_format: "%b %-d, %Y"
+
+ja:
+  home: /ja/
+  site_title: 機械学習とデータ科学ユニット
+  short_title: OIST MLDS
+  institute: 沖縄科学技術大学院大学（OIST）
+  nav:
+    - { title: ホーム, url: /ja/ }
+    - { title: ニュース, url: /ja/news/ }
+    - { title: プロジェクト, url: /ja/projects/ }
+    - { title: メンバー, url: /ja/members/ }
+    - { title: 業績, url: /ja/publication/ }
+    - { title: 募集, url: /ja/join-us/ }
+    - { title: お問い合わせ, url: /ja/contact/ }
+  switch_label: English
+  switch_lang: en
+  skip: 本文へ移動
+  menu: メニュー
+  news: ニュース
+  all_news: ニュース一覧 →
+  projects: プロジェクト
+  all_projects: プロジェクト一覧 →
+  back_projects: ← プロジェクト一覧
+  people: メンバー
+  collaborators: 共同研究者
+  selected_publications: 主な論文
+  paper: 本の論文
+  papers: 本の論文
+  new_direction: 新しいテーマ
+  current_visitors: 現在のインターン・訪問者
+  alumni: 過去のメンバー
+  search_placeholder: タイトル・著者・会議名で検索…
+  search_label: 論文を検索
+  filter_label: 種類で絞り込み
+  all: すべて
+  conference: 国際会議
+  journal: 論文誌
+  preprint: プレプリント
+  no_match: 該当する論文はありません。
+  news_note: ニュース記事は英語のみで掲載しています。
+  footer_lines:
+    - 機械学習とデータ科学ユニット
+    - 沖縄科学技術大学院大学（OIST）
+    - 〒904-0495 沖縄県国頭郡恩納村字谷茶1919-1
+  copyright: OIST 機械学習とデータ科学ユニット
+  email_label: E-mail
+  date_format: "%Y年%-m月%-d日"
+
+# Japanese names for member groups and roles used in members.yml / alumni.yml.
+# Anything not listed is shown as written.
+ja_terms:
+  Researchers: 研究員
+  Researcher: 研究員
+  Ph.D. students: 博士課程学生
+  Ph.D. student: 博士課程学生
+  Ph.D. student (OIST): 博士課程学生（OIST）
+  Visiting Researchers: 客員研究員
+  Visiting Researcher: 客員研究員
+  Administration: 事務
+  Research Unit Administrator: リサーチユニット・アドミニストレーター
+  Postdoc / Research Scientist / Assistant Professor: ポスドク・研究員・助教
+  Visitors: 訪問研究者
+  Rotation students (OIST): ローテーション学生（OIST）
+  Students / part-time students / visiting students: 学生・非常勤・訪問学生
+  Interns: インターン
+  Current focus: 現在の重点テーマ

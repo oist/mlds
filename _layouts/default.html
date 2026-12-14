@@ -1,18 +1,21 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+{% include lang.html %}<!DOCTYPE html>
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo title=false %}
-  <title>{% if page.title and page.url != '/' %}{{ page.title | strip_html }} | {% endif %}{{ site.short_title }} — {{ site.title }}</title>
+  <title>{% if page.title and page.url != t.home %}{{ page.title | strip_html }} | {% endif %}{{ t.short_title }} — {{ t.site_title }}</title>
+  {% include alt-url.html %}
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+  {% if alt_exact %}<link rel="alternate" hreflang="{{ t.switch_lang }}" href="{{ alt_url | absolute_url }}">{% endif %}
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/logos/favicon-32.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/img/logos/favicon-192.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/logos/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% feed_meta %}
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body class="lang-{{ lang }}">
+  <a class="skip-link" href="#main">{{ t.skip }}</a>
   {% include header.html %}
   <main id="main">
     {{ content }}

@@ -1,0 +1,1 @@
+{% comment %}Prints include.text translated for the current language (Japanese terms from i18n.yml).{% endcomment %}{% assign _l = page.lang | default: 'en' %}{% if _l == 'ja' and site.data.i18n.ja_terms[include.text] %}{{ site.data.i18n.ja_terms[include.text] }}{% else %}{{ include.text }}{% endif %}

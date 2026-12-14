@@ -17,7 +17,7 @@ It is a [Jekyll](https://jekyllrb.com/) site built and deployed by GitHub Pages
 | Who works on a project | `_data/members.yml` → `projects: [...]` | Use the project file names (e.g. `jepa`). |
 | Papers on a project | `_bibliography/papers.bib` → `projects = {jepa, ml-theory}` | The project page lists these papers automatically. |
 | About / Join us / Contact | `index.html`, `join-us.md`, `contact.md` | Edit the text directly. |
-| Menu | `_config.yml` → `navigation` | |
+| Menu and interface text (both languages) | `_data/i18n.yml` | |
 | Bold names in publications | `_config.yml` → `highlight_authors` | Must match the author name as written in the .bib. |
 
 A news post looks like this:
@@ -30,6 +30,24 @@ categories: [Accepted papers]   # or Intern, Member, Workshop
 ---
 Text in Markdown. **Bold**, *italic*, [links](https://example.com), lists, ...
 ```
+
+### English and Japanese
+
+English is the default; the Japanese site lives under `ja/` (served at `/ja/...`), and the
+header has a 日本語 / English switch that goes to the same page in the other language.
+
+- **Shared automatically:** members, alumni, publications, project people and collaborators,
+  and news. Edit them once and both languages update.
+- **Written twice:** the text of the home page (`index.html` / `ja/index.html`),
+  Join us, Contact and each project (`_projects/<name>.md` / `ja/projects/<name>.md`).
+  When you change one, update the other too.
+- **News posts are English only.** The Japanese news page lists them with a short note.
+- Japanese names of member groups and roles (e.g. Ph.D. student → 博士課程学生) are in
+  `_data/i18n.yml` under `ja_terms`; add a line there when you introduce a new role.
+
+To add a new project in both languages, create `_projects/<name>.md` and
+`ja/projects/<name>.md` with `layout: project`, `project: <name>` and
+`permalink: /ja/projects/<name>/` (copy an existing file).
 
 ### Projects
 

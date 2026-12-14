@@ -1,0 +1,15 @@
+{% include lang.html %}{% include project-list.html %}
+<ul class="project-grid">
+  {% for pr in project_list %}
+  {% assign key = pr.project | default: pr.slug %}
+  {% assign n = site.data.publications | where_exp: "p", "p.projects contains key" %}
+  <li>
+    <a class="project-card" href="{{ pr.url | relative_url }}">
+      {% if pr.status %}<span class="status">{% include tr.html text=pr.status %}</span>{% endif %}
+      <strong>{{ pr.title }}</strong>
+      <span class="summary">{{ pr.summary }}</span>
+      <span class="meta">{% if n.size > 0 %}{% if lang == 'ja' %}{{ n.size }}{{ t.papers }}{% else %}{{ n.size }} {% if n.size > 1 %}{{ t.papers }}{% else %}{{ t.paper }}{% endif %}{% endif %}{% else %}{{ t.new_direction }}{% endif %} →</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

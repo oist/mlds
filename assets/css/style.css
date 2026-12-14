@@ -242,5 +242,13 @@ a.topic-link:hover { text-decoration: none; }
 .topics li:has(a.topic-link) { padding: 0; }
 .topics li:has(a.topic-link):hover { border-color: var(--sea); }
 .topics a.topic-link { padding: 14px 16px; }
-.topics-more { grid-column: 2; margin: 4px 0 0; text-align: right; }
-@media (max-width: 900px) { .topics-more { grid-column: 1; } }
+.topics-more { margin: 14px 0 0; text-align: right; }
+
+/* ---------- language switch ---------- */
+.site-nav a.lang-switch { margin-left: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .88rem; color: var(--sea); }
+.site-nav a.lang-switch:hover { border-color: var(--sea); background: var(--sea-light); }
+@media (max-width: 1080px) and (min-width: 861px) { .site-nav a { padding: 8px 9px; font-size: .9rem; } }
+@media (max-width: 860px) { .site-nav a.lang-switch { margin: 8px 0 0; align-self: flex-start; } }
+.lang-ja body, body.lang-ja { line-height: 1.8; }
+body.lang-ja .hero h1 { letter-spacing: 0; }
+body.lang-ja .page-header h1 { letter-spacing: 0; }

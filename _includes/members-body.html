@@ -1,0 +1,28 @@
+{% include lang.html %}
+{% for g in site.data.members %}
+<h2>{% include tr.html text=g.group %}</h2>
+<ul class="people">
+  {% for m in g.people %}{% include person-card.html person=m %}{% endfor %}
+</ul>
+{% endfor %}
+
+{% if site.data.alumni.visitors_current.size > 0 %}
+<h2>{{ t.current_visitors }}</h2>
+<ul class="plain-list">
+  {% for p in site.data.alumni.visitors_current %}
+  <li>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span>{{ p.note }}</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2>{{ t.alumni }}</h2>
+{% for g in site.data.alumni.alumni %}
+<details class="alumni"{% if forloop.first %} open{% endif %}>
+  <summary>{% include tr.html text=g.group %} <span class="count">{{ g.people.size }}</span></summary>
+  <ul class="plain-list">
+    {% for p in g.people %}
+    <li>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span>{{ p.note }}</span></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endfor %}
