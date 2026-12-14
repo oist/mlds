@@ -1,0 +1,54 @@
+# Current members, shown on /members/ in this order within each group.
+# photo: file name in assets/img/members/ (leave out to show initials)
+# url:   personal page (leave out if none)
+
+- group: Researchers
+  people:
+    - name: Makoto Yamada
+      role: Researcher
+      topic: Representation Learning
+      photo: makoto-yamada.jpg
+      url: https://groups.oist.jp/mlds/makoto-yamada
+    - name: Mohammad Sabokrou
+      role: Researcher
+      topic: Trustworthy ML
+      photo: mohammad-sabokrou.jpg
+      url: https://sabokrou.github.io/
+    - name: Yao-Hung Hubert Tsai
+      role: Researcher
+      topic: Deep Learning
+      photo: yao-hung-hubert-tsai.jpg
+      url: https://yaohungt.github.io/
+
+- group: Ph.D. students
+  people:
+    - name: Kaoru Otsuka
+      role: Ph.D. student
+      topic: Optimization
+      photo: kaoru-otsuka.jpg
+      url: https://roppinhoppin.github.io
+    - name: Cléa Laouar
+      role: Ph.D. student (OIST)
+      topic: Physics-informed ML
+      photo: clea-laouar.jpg
+    - name: Ayoub Rhim
+      role: Ph.D. student
+      topic: Computer Vision
+      url: https://dblp.org/pid/340/1783.html
+    - name: Mohammad Taha Fakharian
+      role: Ph.D. student
+      topic: NeuroAI
+      photo: mohammad-taha-fakharian.jpg
+      url: https://scholar.google.com/citations?user=66E4yUIAAAAJ&hl=en
+    - name: Haruka Eshima
+      role: Ph.D. student
+      topic: Deep Learning Theory
+      photo: haruka-eshima.jpg
+      url: https://hw581.github.io/
+
+- group: Administration
+  people:
+    - name: Chikako Sugiyama
+      role: Research Unit Administrator
+      topic: Administration
+      photo: chikako-sugiyama.jpg

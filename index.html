@@ -1,0 +1,49 @@
+---
+layout: default
+title: About us
+---
+<section class="hero" style="--hero: url('{{ '/assets/img/hero.jpg' | relative_url }}')">
+  <div class="container hero-inner">
+    <p class="eyebrow">Okinawa Institute of Science and Technology</p>
+    <h1>Machine Learning and<br>Data Science Unit</h1>
+    <p class="hero-lead">Developing fundamental machine learning algorithms, and using them to make new scientific discoveries.</p>
+    <div class="hero-actions">
+      <a class="button" href="{{ '/join-us/' | relative_url }}">Join us</a>
+      <a class="button ghost" href="{{ '/publication/' | relative_url }}">Publications</a>
+    </div>
+  </div>
+</section>
+
+<section class="container section about">
+  <div class="about-text prose">
+    <h2>About us</h2>
+    <p>In the Machine Learning and Data Science (MLDS) Unit, we focus on developing fundamental machine learning algorithms and solving important scientific problems using machine learning. We are currently interested in statistical modeling for high-dimensional data, including kernel and deep learning models, and in geometric machine learning algorithms, including graph neural networks (GNNs) and optimal transport. In addition to developing ML models, we develop new machine learning methods to automatically find new scientific discoveries from data.</p>
+  </div>
+  <ul class="topics">
+    <li><strong>Optimal transport</strong><span>Fast Wasserstein distances, tree-Wasserstein, structured representations</span></li>
+    <li><strong>Representation learning</strong><span>Self-supervised, hyperbolic and hierarchical embeddings</span></li>
+    <li><strong>Trustworthy ML</strong><span>Anomaly and novelty detection, adversarial robustness</span></li>
+    <li><strong>Optimization &amp; theory</strong><span>Decentralized and federated learning, loss landscapes</span></li>
+    <li><strong>Kernel methods &amp; feature selection</strong><span>High-dimensional statistical modeling</span></li>
+    <li><strong>Machine learning for science</strong><span>Applications in the natural sciences with OIST colleagues</span></li>
+  </ul>
+</section>
+
+<section class="band">
+  <div class="container facts">
+    <div><strong>OIST</strong><span>Part of Japan’s international and interdisciplinary research institute, very strong in the natural sciences — so you can work on both fundamental ML and ML for science.</span></div>
+    <div><strong>International</strong><span>Our members and collaborators come from all over the world.</span></div>
+    <div><strong>Top venues</strong><span>We regularly publish at NeurIPS, ICML, ICLR, AISTATS and CVPR.</span></div>
+    <div><strong>Collaboration</strong><span>We have collaborated with researchers at CMU, Oxford and UCL, and actively work with industry.</span></div>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="section-head">
+    <h2>News</h2>
+    <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
+  </div>
+  <ul class="news-list">
+    {% for post in site.posts limit: 6 %}{% include news-item.html post=post %}{% endfor %}
+  </ul>
+</section>

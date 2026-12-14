@@ -1,0 +1,1646 @@
+[
+ {
+  "key": "zeng2026task",
+  "type": "journal",
+  "title": "Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic",
+  "authors": [
+   "Siqi Zeng",
+   "Yifei He",
+   "Meitong Liu",
+   "Weiqiu You",
+   "Yifan HAO",
+   "Yao-Hung Hubert Tsai",
+   "Makoto Yamada",
+   "Han Zhao"
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "venue_short": "TMLR",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "otsuka2026delayed",
+  "type": "conference",
+  "title": "Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation",
+  "authors": [
+   "Kaoru Otsuka",
+   "Yuki Takezawa",
+   "Makoto Yamada"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "eshima2026icmlworkshop",
+  "type": "conference",
+  "title": "Effects of width-dependent model hyperparameters and l_2-regularization on the loss landscape of two-layer ReLU networks",
+  "authors": [
+   "Haruka Eshima",
+   "Makoto Yamada"
+  ],
+  "venue": "ICML HiLD workshop",
+  "venue_short": "ICML Workshop",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "smrmr2026",
+  "type": "journal",
+  "title": "Sparse Minimum Redundancy Maximum Relevance for Feature Selection",
+  "authors": [
+   "Peter Naylor",
+   "Benjamin Poignard",
+   "Hector Climente-Gonzalez",
+   "Makoto Yamada"
+  ],
+  "venue": "Scandinavian Journal of Statistics",
+  "venue_short": "Scand. J. Stat.",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "iclr2026-1",
+  "type": "conference",
+  "title": "FedMuon: Federated Learning with Bias-corrected LMO-based Optimization",
+  "authors": [
+   "Yuki Takezawa",
+   "Anastasia Koloskova",
+   "Xiaowen Jiang",
+   "Sebastian U. Stich"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "amir2026nc",
+  "type": "journal",
+  "title": "What are we really measuring? Rethinking dataset bias in web-scale natural image collections via unsupervised semantic clustering",
+  "authors": [
+   "Amir Hossein Saleknia",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "Neurocomputing",
+  "venue_short": "Neurocomputing",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": ""
+ },
+ {
+  "key": "neurips2025-1",
+  "type": "conference",
+  "title": "FrameShield: Adversarially Robust Video Anomaly Detection",
+  "authors": [
+   "Mojtaba Nafez",
+   "Mobina Poulaei",
+   "Nikan Vasei",
+   "Bardia moakhar",
+   "Mohammad Sabokrou",
+   "Mohammad Hossein Rohban"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "neurips2025-2",
+  "type": "conference",
+  "title": "APML: Adaptive Probabilistic Matching Loss for Robust 3D Point Cloud Reconstruction",
+  "authors": [
+   "Sasan Sharifipour",
+   "Constantino Alvarez Casado",
+   "Mohammad Sabokrou",
+   "Miguel Bordallo López"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "neurips2025-3",
+  "type": "conference",
+  "title": "Any-stepsize Gradient Descent for Separable Data under Fenchel–Young Losses",
+  "authors": [
+   "Han Bao",
+   "Shinsaku Sakaue",
+   "Yuki Takezawa"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "neurips2025-4",
+  "type": "conference",
+  "title": "Revisiting 1-peer Exponential Graph for Enhancing Decentralized Learning Efficiency",
+  "authors": [
+   "Kenta Niwa",
+   "Yuki Takezawa",
+   "Guoqiang Zhang",
+   "W. Bastiaan Kleijn"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "takezawa2025exploiting",
+  "type": "conference",
+  "title": "Exploiting Similarity for Computation and Communication-Efficient Decentralized Optimization",
+  "authors": [
+   "Yuki Takezawa",
+   "Xiaowen Jiang",
+   "Anton Rodomanov",
+   "Sebastian U Stich"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "mohammad2025-1",
+  "type": "journal",
+  "title": "A Unified Concept-Based System for Local, Global, and Misclassification Explanations",
+  "authors": [
+   "Fatemeh Aghaeipoor",
+   "Dorsa Asgarian",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "Neurocomputing",
+  "venue_short": "Neurocomputing",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "mohammad2025-2",
+  "type": "journal",
+  "title": "Projan: A probabilistic trojan attack on deep neural networks",
+  "authors": [
+   "Mehrin Saremi",
+   "Mohammad Khalooei",
+   "Razieh Rastgoo",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "Knowledge-Based Systems",
+  "venue_short": "KBS",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "takezawa2025necessary",
+  "type": "journal",
+  "title": "Necessary and Sufficient Watermark for Large Language Models",
+  "authors": [
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Han Bao",
+   "Kenta Niwa",
+   "Makoto Yamada"
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "venue_short": "TMLR",
+  "details": "",
+  "note": "Expert Certification",
+  "year": 2025,
+  "url": "https://openreview.net/forum?id=FcyHZ6Q4k0"
+ },
+ {
+  "key": "he2025towards",
+  "type": "journal",
+  "title": "Towards the Effect of Examples on In-Context Learning: A Theoretical Case Study",
+  "authors": [
+   "Pengfei He",
+   "Yingqian Cui",
+   "Han Xu",
+   "Hui Liu",
+   "Makoto Yamada",
+   "Jiliang Tang",
+   "Yue Xing"
+  ],
+  "venue": "Stat",
+  "venue_short": "Stat",
+  "details": "vol. 14, no. 1, pp. e70045",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "iclr2025-5",
+  "type": "conference",
+  "title": "PhiNets: Brain-inspired Non-contrastive Learning Based on Temporal Prediction Hypothesis",
+  "authors": [
+   "Satoki Ishikawa",
+   "Makoto Yamada",
+   "Han Bao",
+   "Yuki Takezawa"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "iclr2025-4",
+  "type": "conference",
+  "title": "Learning Structured Representations by Embedding Class Hierarchy with Fast Optimal Transport",
+  "authors": [
+   "Siqi Zeng",
+   "Sixian Du",
+   "Makoto Yamada",
+   "Han Zhao"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "iclr2025-3",
+  "type": "conference",
+  "title": "Fast unsupervised ground metric learning with tree-Wasserstein distance",
+  "authors": [
+   "Kira M Düsterwald",
+   "Samo Hromadka",
+   "Makoto Yamada"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "iclr2025-2",
+  "type": "conference",
+  "title": "Scalable Decentralized Learning with Teleportation",
+  "authors": [
+   "Yuki Takezawa",
+   "Sebastian Stich"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "iclr2025-1",
+  "type": "conference",
+  "title": "Adversarially Robust Anomaly Detection through Spurious Negative Pair Mitigation",
+  "authors": [
+   "Hossein Mirzaei",
+   "Mojtaba Nafez",
+   "Jafar Habibi",
+   "Mohammad Sabokrou",
+   "Mohammad Hossein Rohban"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "naacl2025",
+  "type": "conference",
+  "title": "Data Poisoning for In-context Learning",
+  "authors": [
+   "Pengfei He",
+   "Han Xu",
+   "Yue Xing",
+   "Hui Liu",
+   "Makoto Yamada",
+   "Jiliang Tang"
+  ],
+  "venue": "NAACL Findings",
+  "venue_short": "NAACL Findings",
+  "details": "",
+  "note": "",
+  "year": 2025,
+  "url": ""
+ },
+ {
+  "key": "pengfei2024tmlr",
+  "type": "journal",
+  "title": "Stealthy Backdoor Attack via Confidence-driven Sampling",
+  "authors": [
+   "Pengfei He",
+   "Han Xu",
+   "Jie Ren",
+   "Yingqian Cui",
+   "Shenglai Zeng",
+   "Yue Xing",
+   "Jiliang Tang",
+   "Makoto Yamada",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "venue_short": "TMLR",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": "https://openreview.net/forum?id=Flh5EXz8dA"
+ },
+ {
+  "key": "yamada2024entropy",
+  "type": "journal",
+  "title": "An Empirical Study of Simplicial Representation Learning with Wasserstein Distance",
+  "authors": [
+   "Makoto Yamada",
+   "Yuki Takezawa",
+   "Guillaume Houry",
+   "Kira Michaela Dusterwald",
+   "Deborah Sulem",
+   "Han Zhao",
+   "Yao-Hung Hubert Tsai"
+  ],
+  "venue": "Entropy",
+  "venue_short": "Entropy",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "takezawa2024neurips",
+  "type": "conference",
+  "title": "Polyak Meets Parameter-free Clipped Gradient Descent",
+  "authors": [
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Han Bao",
+   "Kenta Niwa",
+   "Makoto Yamada"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "mirzaei2024neurips",
+  "type": "conference",
+  "title": "Scanning Trojaned Models Using Out-of-Distribution Samples",
+  "authors": [
+   "Hossein Mirzaei",
+   "Ali Ansari",
+   "Bahar Dibaei Nia",
+   "Mojtaba Nafez",
+   "Moein Madadi",
+   "Sepehr Rezaee",
+   "Zeinab Sadat Taghavi",
+   "Arad Maleki",
+   "Kian Shamsaie",
+   "Mahdi Hajialilue",
+   "Jafar Habibi",
+   "Mohammad Sabokrou",
+   "Mohammad Hossein Rohban"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "sinha2024neurips",
+  "type": "conference",
+  "title": "Learning Structured Representations with Hyperbolic Embeddings",
+  "authors": [
+   "Aditya Sinha",
+   "Siqi Zeng",
+   "Makoto Yamada",
+   "Han Zhao"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "yuping-emnlp-2024-1",
+  "type": "conference",
+  "title": "Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis",
+  "authors": [
+   "Yuping Lin",
+   "Pengfei He",
+   "Han Xu",
+   "Yue Xing",
+   "Makoto Yamada",
+   "Hui Liu",
+   "Jiliang Tang"
+  ],
+  "venue": "EMNLP",
+  "venue_short": "EMNLP",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "mohammadcvpr2024-1",
+  "type": "conference",
+  "title": "Universal Novelty Detection through Adaptive Contrastive Learning",
+  "authors": [
+   "Hossein Mirzaei",
+   "Mojtaba Nafez",
+   "Mohammad Jafari",
+   "Mohammad Bagher Soltani",
+   "Mohammad Azizmalayeri",
+   "Jafar Habibi",
+   "Mohammad Hossein Rohban",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "CVPR",
+  "venue_short": "CVPR",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "mohammadcvpr2024-2",
+  "type": "conference",
+  "title": "Adversarial Backdoor Attack by Naturalistic Data Poisoning on Trajectory Prediction in Autonomous Driving",
+  "authors": [
+   "Mozhgan Pourkeshavarz",
+   "Mohammad Sabokrou",
+   "Amir Rasouli"
+  ],
+  "venue": "CVPR",
+  "venue_short": "CVPR",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "aistats_guillaume",
+  "type": "conference",
+  "title": "Fast 1-Wasserstein distance approximations using greedy strategies",
+  "authors": [
+   "Guillaume Houry",
+   "Han Bao",
+   "Han Zhao",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "iclr2024",
+  "type": "conference",
+  "title": "Structural Fairness-aware Active Learning for Graph Neural Networks",
+  "authors": [
+   "Haoyu Han",
+   "Xiaorui Liu",
+   "Li Ma",
+   "MohamadAli Torkamani",
+   "Hui Liu",
+   "Jiliang Tang",
+   "Makoto Yamada"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "naylor2024implicit",
+  "type": "conference",
+  "title": "Implicit neural representation for change detection",
+  "authors": [
+   "Peter Naylor",
+   "Diego Di Carlo",
+   "Arianna Traviglia",
+   "Makoto Yamada",
+   "Marco Fiorucci"
+  ],
+  "venue": "WACV",
+  "venue_short": "WACV",
+  "details": "",
+  "note": "",
+  "year": 2024,
+  "url": ""
+ },
+ {
+  "key": "otaoEMNLP2023",
+  "type": "conference",
+  "title": "A linear time approximation of Wasserstein distance with word embedding selection",
+  "authors": [
+   "Sho Otao",
+   "Makoto Yamada"
+  ],
+  "venue": "EMNLP",
+  "venue_short": "EMNLP",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "laouarEMNLP2023",
+  "type": "conference",
+  "title": "Large-scale similarity search with Optimal Transport",
+  "authors": [
+   "Cléa Laouar",
+   "Yuki Takezawa",
+   "Makoto Yamada"
+  ],
+  "venue": "EMNLP",
+  "venue_short": "EMNLP",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "takezawa2023neurips",
+  "type": "conference",
+  "title": "Beyond Exponential Graph: Communication-Efficient Topologies for Decentralized Learning via Finite-time Convergence",
+  "authors": [
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Han Bao",
+   "Kenta Niwa",
+   "Makoto Yamada"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "takezawa2023momentum",
+  "type": "journal",
+  "title": "Momentum Tracking: Momentum Acceleration for Decentralized Deep Learning on Heterogeneous Data",
+  "authors": [
+   "Yuki Takezawa",
+   "Han Bao",
+   "Kenta Niwa",
+   "Ryoma Sato",
+   "Makoto Yamada"
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "venue_short": "TMLR",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": "https://openreview.net/forum?id=8koy8QuTZD"
+ },
+ {
+  "key": "ahmadi2023mitigating",
+  "type": "conference",
+  "title": "Mitigating Bias: Enhancing Image Classification by Improving Model Explanations",
+  "authors": [
+   "Raha Ahmadi",
+   "Mohammad Javad Rajabi",
+   "Mohammad Khalooiem",
+   "Mohamamd Sabokrou"
+  ],
+  "venue": "ACML",
+  "venue_short": "ACML",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "takezawa2022communication",
+  "type": "journal",
+  "title": "Communication compression for decentralized learning with operator splitting methods",
+  "authors": [
+   "Yuki Takezawa",
+   "Kenta Niwa",
+   "Makoto Yamada"
+  ],
+  "venue": "IEEE Transactions on Signal and Information Processing over Networks",
+  "venue_short": "IEEE TSIPN",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "LIU2023107685",
+  "type": "journal",
+  "title": "Inflating 2D Convolution Weights for Efficient Generation of 3D Medical Images",
+  "authors": [
+   "Yanbin Liu",
+   "Girish Dwivedi",
+   "Farid Boussaid",
+   "Frank Sanfilippo",
+   "Makoto Yamada",
+   "Mohammed Bennamoun"
+  ],
+  "venue": "Computer Methods and Programs in Biomedicine",
+  "venue_short": "CMPB",
+  "details": "pp. 107685",
+  "note": "",
+  "year": 2023,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0169260723003504"
+ },
+ {
+  "key": "fiorucci2023optimal",
+  "type": "journal",
+  "title": "Optimal Transport for Change Detection on LiDAR Point Clouds",
+  "authors": [
+   "Marco Fiorucci",
+   "Peter Naylor",
+   "Makoto Yamada"
+  ],
+  "venue": "IGARSS",
+  "venue_short": "IGARSS",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "singh2023fsnet",
+  "type": "journal",
+  "title": "Fsnet: Feature selection network on high-dimensional biological data",
+  "authors": [
+   "Dinesh Singh",
+   "Héctor Climente-González",
+   "Mathis Petrovich",
+   "Eiryo Kawakami",
+   "Makoto Yamada"
+  ],
+  "venue": "IJCNN",
+  "venue_short": "IJCNN",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "TNNLS2023_BSSD",
+  "type": "journal",
+  "title": "Bilaterally-normalized Scale-consistent Sinkhorn Distance for Few-shot Image Classification",
+  "authors": [
+   "Yanbin Liu",
+   "Linchao Zhu",
+   "Xiaohan Wang",
+   "Makoto Yamada",
+   "Yi Yang"
+  ],
+  "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+  "venue_short": "IEEE TNNLS",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": "https://doi.org/10.1109/TNNLS.2023.3262351"
+ },
+ {
+  "key": "aistats_hataya",
+  "type": "conference",
+  "title": "Nyström Method for Accurate and Scalable Implicit Differentiation",
+  "authors": [
+   "Ryuichiro Hataya",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "iclr2",
+  "type": "conference",
+  "title": "Robust Graph Dictionary Learning",
+  "authors": [
+   "Weijie Liu",
+   "Jiahao Xie",
+   "Chao Zhang",
+   "Makoto Yamada",
+   "Nenggan Zheng",
+   "Hui Qian"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "DBLP:journals/corr/abs-2205-14297",
+  "type": "conference",
+  "title": "Fake It Till You Make It: Near-Distribution Novelty Detection by Score-Based Generative Models",
+  "authors": [
+   "Hossein Mirzaei",
+   "Mohammadreza Salehi",
+   "Sajjad Shahabi",
+   "Efstratios Gavves",
+   "Cees G. M. Snoek",
+   "Mohammad Sabokrou",
+   "Mohammad Hossein Rohban"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "climente2023network",
+  "type": "journal",
+  "title": "A network-guided protocol to discover susceptibility genes in genome-wide association studies using stability selection",
+  "authors": [
+   "Héctor Climente-González",
+   "Chloé-Agathe Azencott",
+   "Makoto Yamada"
+  ],
+  "venue": "STAR protocols",
+  "venue_short": "STAR protocols",
+  "details": "vol. 4, no. 1, pp. 101998",
+  "note": "",
+  "year": 2023,
+  "url": ""
+ },
+ {
+  "key": "huang2022graphlime",
+  "type": "journal",
+  "title": "Graphlime: Local interpretable model explanations for graph neural networks",
+  "authors": [
+   "Qiang Huang",
+   "Makoto Yamada",
+   "Yuan Tian",
+   "Dinesh Singh",
+   "Yi Chang"
+  ],
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "venue_short": "IEEE TKDE",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": ""
+ },
+ {
+  "key": "yamada2022approximating",
+  "type": "journal",
+  "title": "Approximating 1-Wasserstein Distance with Trees",
+  "authors": [
+   "Makoto Yamada",
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Han Bao",
+   "Zornitsa Kozareva",
+   "Sujith Ravi"
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "venue_short": "TMLR",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://doi.org/10.1016/j.joi.2022.101283"
+ },
+ {
+  "key": "DBLP:journals/joi/SatoYK22",
+  "type": "journal",
+  "title": "Poincare: Recommending Publication Venues via Treatment Effect Estimation",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "J. Informetrics",
+  "venue_short": "J. Informetrics",
+  "details": "vol. 16, no. 2, pp. 101283",
+  "note": "",
+  "year": 2022,
+  "url": "https://doi.org/10.1016/j.joi.2022.101283"
+ },
+ {
+  "key": "DBLP:journals/tkdd/SatoYK22",
+  "type": "journal",
+  "title": "Constant Time Graph Neural Networks",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "ACM Trans. Knowl. Discov. Data",
+  "venue_short": "ACM TKDD",
+  "details": "vol. 16, no. 5, pp. 92:1–92:31",
+  "note": "",
+  "year": 2022,
+  "url": "https://doi.org/10.1145/3502733"
+ },
+ {
+  "key": "DBLP:conf/aistats/TakezawaSKRY22",
+  "type": "conference",
+  "title": "Fixed Support Tree-Sliced Wasserstein Barycenter",
+  "authors": [
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Zornitsa Kozareva",
+   "Sujith Ravi",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://proceedings.mlr.press/v151/takezawa22a.html"
+ },
+ {
+  "key": "DBLP:conf/aistats/PoignardNCY22",
+  "type": "conference",
+  "title": "Feature screening with kernel knockoffs",
+  "authors": [
+   "Benjamin Poignard",
+   "Peter J. Naylor",
+   "Héctor Climente-González",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://proceedings.mlr.press/v151/poignard22a.html"
+ },
+ {
+  "key": "DBLP:conf/cikm/SatoYK22",
+  "type": "conference",
+  "title": "Twin Papers: A Simple Framework of Causal Inference for Citations via Coupling",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "CIKM",
+  "venue_short": "CIKM",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://doi.org/10.1145/3511808.3557716"
+ },
+ {
+  "key": "DBLP:conf/icml/SatoYK22",
+  "type": "conference",
+  "title": "Re-evaluating Word Mover's Distance",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://proceedings.mlr.press/v162/sato22b.html"
+ },
+ {
+  "key": "DBLP:conf/uai/ChikaharaYK22",
+  "type": "conference",
+  "title": "Feature selection for discovering distributional treatment effect modifiers",
+  "authors": [
+   "Yoichi Chikahara",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "UAI",
+  "venue_short": "UAI",
+  "details": "",
+  "note": "",
+  "year": 2022,
+  "url": "https://proceedings.mlr.press/v180/chikahara22a.html"
+ },
+ {
+  "key": "hashimoto2021combined",
+  "type": "journal",
+  "title": "Combined inhibition of XIAP and BCL2 drives maximal therapeutic efficacy in genetically diverse aggressive acute myeloid leukemia",
+  "authors": [
+   "Mari Hashimoto",
+   "Yoriko Saito",
+   "Ryo Nakagawa",
+   "Ikuko Ogahara",
+   "Shinsuke Takagi",
+   "Sadaaki Takata",
+   "Hanae Amitani",
+   "Mikiko Endo",
+   "Hitomi Yuki",
+   "Jordan A Ramilowski",
+   "others"
+  ],
+  "venue": "Nature Cancer",
+  "venue_short": "Nature Cancer",
+  "details": "vol. 2, no. 3, pp. 340–356",
+  "note": "",
+  "year": 2021,
+  "url": ""
+ },
+ {
+  "key": "DBLP:conf/aistats/LeHY21",
+  "type": "conference",
+  "title": "Flow-based Alignment Approaches for Probability Measures in Different Spaces",
+  "authors": [
+   "Tam Le",
+   "Nhat Ho",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "http://proceedings.mlr.press/v130/le21b.html"
+ },
+ {
+  "key": "DBLP:conf/eacl/ToyokuniYKY21",
+  "type": "conference",
+  "title": "Computationally Efficient Wasserstein Loss for Structured Labels",
+  "authors": [
+   "Ayato Toyokuni",
+   "Sho Yokoi",
+   "Hisashi Kashima",
+   "Makoto Yamada"
+  ],
+  "venue": "EACL",
+  "venue_short": "EACL",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "https://doi.org/10.18653/v1/2021.eacl-srw.1"
+ },
+ {
+  "key": "DBLP:conf/icml/FreidlingPCY21",
+  "type": "conference",
+  "title": "Post-selection inference with HSIC-Lasso",
+  "authors": [
+   "Tobias Freidling",
+   "Benjamin Poignard",
+   "Héctor Climente-González",
+   "Makoto Yamada"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "http://proceedings.mlr.press/v139/freidling21a.html"
+ },
+ {
+  "key": "DBLP:conf/icml/NguyenLYO21",
+  "type": "conference",
+  "title": "Optimal Transport Kernels for Sequential and Parallel Neural Architecture Search",
+  "authors": [
+   "Vu Nguyen",
+   "Tam Le",
+   "Makoto Yamada",
+   "Michael A. Osborne"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "http://proceedings.mlr.press/v139/nguyen21d.html"
+ },
+ {
+  "key": "DBLP:conf/icml/TakezawaSY21",
+  "type": "conference",
+  "title": "Supervised Tree-Wasserstein Distance",
+  "authors": [
+   "Yuki Takezawa",
+   "Ryoma Sato",
+   "Makoto Yamada"
+  ],
+  "venue": "ICML",
+  "venue_short": "ICML",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "http://proceedings.mlr.press/v139/takezawa21a.html"
+ },
+ {
+  "key": "DBLP:conf/nips/YamadaY21",
+  "type": "conference",
+  "title": "Dynamic Sasvi: Strong Safe Screening for Norm-Regularized Least Squares",
+  "authors": [
+   "Hiroaki Yamada",
+   "Makoto Yamada"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "https://proceedings.neurips.cc/paper/2021/hash/7b5b23f4aadf9513306bcd59afb6e4c9-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/nips/LeNYBN21",
+  "type": "conference",
+  "title": "Adversarial Regression with Doubly Non-negative Weighting Matrices",
+  "authors": [
+   "Tam Le",
+   "Truyen Nguyen",
+   "Makoto Yamada",
+   "Jose H. Blanchet",
+   "Viet Anh Nguyen"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "https://proceedings.neurips.cc/paper/2021/hash/8cfef17bee2b7a75a3ce09d40b497f6b-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/pkdd/LiuYTLSY21",
+  "type": "conference",
+  "title": "LSMI-Sinkhorn: Semi-supervised Mutual Information Estimation with Optimal Transport",
+  "authors": [
+   "Yanbin Liu",
+   "Makoto Yamada",
+   "Yao-Hung Hubert Tsai",
+   "Tam Le",
+   "Ruslan Salakhutdinov",
+   "Yi Yang"
+  ],
+  "venue": "ECML",
+  "venue_short": "ECML",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "https://doi.org/10.1007/978-3-030-86486-6_40"
+ },
+ {
+  "key": "DBLP:conf/sdm/SatoYK21",
+  "type": "conference",
+  "title": "Random Features Strengthen Graph Neural Networks",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "SDM",
+  "venue_short": "SDM",
+  "details": "",
+  "note": "",
+  "year": 2021,
+  "url": "https://doi.org/10.1137/1.9781611976700.38"
+ },
+ {
+  "key": "DBLP:journals/neco/WimalawarneYM20",
+  "type": "journal",
+  "title": "Scaled Coupled Norms and Coupled Higher-Order Tensor Completion",
+  "authors": [
+   "Kishan Wimalawarne",
+   "Makoto Yamada",
+   "Hiroshi Mamitsuka"
+  ],
+  "venue": "Neural Comput.",
+  "venue_short": "Neural Comput.",
+  "details": "vol. 32, no. 2, pp. 447–484",
+  "note": "",
+  "year": 2020,
+  "url": "https://doi.org/10.1162/neco\\_a_01254"
+ },
+ {
+  "key": "DBLP:conf/aaai/HuangXSYC20",
+  "type": "conference",
+  "title": "Unsupervised Nonlinear Feature Selection from High-Dimensional Signed Networks",
+  "authors": [
+   "Qiang Huang",
+   "Tingyu Xia",
+   "Huiyan Sun",
+   "Makoto Yamada",
+   "Yi Chang"
+  ],
+  "venue": "AAAI",
+  "venue_short": "AAAI",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/5839"
+ },
+ {
+  "key": "DBLP:conf/aistats/PoignardY20",
+  "type": "conference",
+  "title": "Sparse Hilbert-Schmidt Independence Criterion Regression",
+  "authors": [
+   "Benjamin Poignard",
+   "Makoto Yamada"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "http://proceedings.mlr.press/v108/poignard20a.html"
+ },
+ {
+  "key": "DBLP:conf/aistats/LimYJTMS20",
+  "type": "conference",
+  "title": "More Powerful Selective Kernel Tests for Feature Selection",
+  "authors": [
+   "Jen Ning Lim",
+   "Makoto Yamada",
+   "Wittawat Jitkrittum",
+   "Yoshikazu Terada",
+   "Shigeyuki Matsui",
+   "Hidetoshi Shimodaira"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "http://proceedings.mlr.press/v108/lim20a.html"
+ },
+ {
+  "key": "DBLP:conf/cvpr/LiuZYY20",
+  "type": "conference",
+  "title": "Semantic Correspondence as an Optimal Transport Problem",
+  "authors": [
+   "Yanbin Liu",
+   "Linchao Zhu",
+   "Makoto Yamada",
+   "Yi Yang"
+  ],
+  "venue": "CVPR",
+  "venue_short": "CVPR",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://openaccess.thecvf.com/content\\_CVPR_2020/html/Liu\\_Semantic\\_Correspondence\\_as\\_an\\_Optimal\\_Transport\\_Problem\\_CVPR_2020\\_paper.html"
+ },
+ {
+  "key": "DBLP:conf/dsaa/PhucTYK20",
+  "type": "conference",
+  "title": "Simultaneous Link Prediction on Unaligned Networks Using Graph Embedding and Optimal Transport",
+  "authors": [
+   "Luu Huu Phuc",
+   "Koh Takeuchi",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "DSAA",
+  "venue_short": "DSAA",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://doi.org/10.1109/DSAA49011.2020.00037"
+ },
+ {
+  "key": "DBLP:conf/ecai/ShiraishiLKY20",
+  "type": "conference",
+  "title": "Topological Bayesian Optimization with Persistence Diagrams",
+  "authors": [
+   "Tatsuya Shiraishi",
+   "Tam Le",
+   "Hisashi Kashima",
+   "Makoto Yamada"
+  ],
+  "venue": "ECAI",
+  "venue_short": "ECAI",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://doi.org/10.3233/FAIA200255"
+ },
+ {
+  "key": "DBLP:conf/nips/SatoYK20",
+  "type": "conference",
+  "title": "Fast Unbalanced Optimal Transport on a Tree",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://proceedings.neurips.cc/paper/2020/hash/dba31bb5c75992690f20c2d3b370ec7c-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/nips/Tsai0YMS20",
+  "type": "conference",
+  "title": "Neural Methods for Point-wise Dependency Estimation",
+  "authors": [
+   "Yao-Hung Hubert Tsai",
+   "Han Zhao",
+   "Makoto Yamada",
+   "Louis-Philippe Morency",
+   "Ruslan Salakhutdinov"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2020,
+  "url": "https://proceedings.neurips.cc/paper/2020/hash/00a03ec6533ca7f5c644d198d815329c-Abstract.html"
+ },
+ {
+  "key": "DBLP:journals/bioinformatics/Climente-Gonzalez19",
+  "type": "journal",
+  "title": "Block HSIC Lasso: model-free biomarker detection for ultra-high dimensional data",
+  "authors": [
+   "Héctor Climente-González",
+   "Chloé-Agathe Azencott",
+   "Samuel Kaski",
+   "Makoto Yamada"
+  ],
+  "venue": "Bioinform.",
+  "venue_short": "Bioinform.",
+  "details": "vol. 35, no. 14, pp. i427–i435",
+  "note": "",
+  "year": 2019,
+  "url": "https://doi.org/10.1093/bioinformatics/btz333"
+ },
+ {
+  "key": "DBLP:journals/jcb/ParkYIM19",
+  "type": "journal",
+  "title": "Robust Sample-Specific Stability Selection with Effective Error Control",
+  "authors": [
+   "Heewon Park",
+   "Makoto Yamada",
+   "Seiya Imoto",
+   "Satoru Miyano"
+  ],
+  "venue": "J. Comput. Biol.",
+  "venue_short": "J. Comput. Biol.",
+  "details": "vol. 26, no. 3, pp. 202–217",
+  "note": "",
+  "year": 2019,
+  "url": "https://doi.org/10.1089/cmb.2018.0180"
+ },
+ {
+  "key": "DBLP:conf/acml/SatoYK19",
+  "type": "conference",
+  "title": "Learning to Sample Hard Instances for Graph Algorithms",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "ACML",
+  "venue_short": "ACML",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "http://proceedings.mlr.press/v101/sato19a.html"
+ },
+ {
+  "key": "DBLP:conf/emnlp/TsaiBYMS19",
+  "type": "conference",
+  "title": "Transformer Dissection: An Unified Understanding for Transformer's Attention via the Lens of Kernel",
+  "authors": [
+   "Yao-Hung Hubert Tsai",
+   "Shaojie Bai",
+   "Makoto Yamada",
+   "Louis-Philippe Morency",
+   "Ruslan Salakhutdinov"
+  ],
+  "venue": "EMNLP",
+  "venue_short": "EMNLP",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://doi.org/10.18653/v1/D19-1443"
+ },
+ {
+  "key": "DBLP:conf/iclr/YamadaWTOSTF19",
+  "type": "conference",
+  "title": "Post Selection Inference with Incomplete Maximum Mean Discrepancy Estimator",
+  "authors": [
+   "Makoto Yamada",
+   "Denny Wu",
+   "Yao-Hung Hubert Tsai",
+   "Hirofumi Ohta",
+   "Ruslan Salakhutdinov",
+   "Ichiro Takeuchi",
+   "Kenji Fukumizu"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://openreview.net/forum?id=BkG5SjR5YQ"
+ },
+ {
+  "key": "DBLP:conf/ismar/SomeyaHY019",
+  "type": "conference",
+  "title": "OSTNet: Calibration Method for Optical See-Through Head-Mounted Displays via Non-Parametric Distortion Map Generation",
+  "authors": [
+   "Kiyosato Someya",
+   "Yuichi Hiroi",
+   "Makoto Yamada",
+   "Yuta Itoh"
+  ],
+  "venue": "ISMAR",
+  "venue_short": "ISMAR",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://doi.org/10.1109/ISMAR-Adjunct.2019.00-34"
+ },
+ {
+  "key": "DBLP:conf/itsc/TanakaYKKHS19",
+  "type": "conference",
+  "title": "In-Vehicle Network Intrusion Detection and Explanation Using Density Ratio Estimation",
+  "authors": [
+   "Daiki Tanaka",
+   "Makoto Yamada",
+   "Hisashi Kashima",
+   "Takeshi Kishikawa",
+   "Tomoyuki Haga",
+   "Takamitsu Sasaki"
+  ],
+  "venue": "ITSC",
+  "venue_short": "ITSC",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://doi.org/10.1109/ITSC.2019.8917300"
+ },
+ {
+  "key": "DBLP:conf/nips/LimYSJ19",
+  "type": "conference",
+  "title": "Kernel Stein Tests for Multiple Model Comparison",
+  "authors": [
+   "Jen Ning Lim",
+   "Makoto Yamada",
+   "Bernhard Schölkopf",
+   "Wittawat Jitkrittum"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/bb7946e7d85c81a9e69fee1cea4a087c-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/nips/SatoYK19",
+  "type": "conference",
+  "title": "Approximation Ratios of Graph Neural Networks for Combinatorial Problems",
+  "authors": [
+   "Ryoma Sato",
+   "Makoto Yamada",
+   "Hisashi Kashima"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/635440afdfc39fe37995fed127d7df4f-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/nips/LeYFC19",
+  "type": "conference",
+  "title": "Tree-Sliced Variants of Wasserstein Distances",
+  "authors": [
+   "Tam Le",
+   "Makoto Yamada",
+   "Kenji Fukumizu",
+   "Marco Cuturi"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2019,
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/2d36b5821f8affc6868b59dfc9af6c9f-Abstract.html"
+ },
+ {
+  "key": "nitta2018intelligent",
+  "type": "journal",
+  "title": "Intelligent image-activated cell sorting",
+  "authors": [
+   "Nao Nitta",
+   "Takeaki Sugimura",
+   "Akihiro Isozaki",
+   "Hideharu Mikami",
+   "Kei Hiraki",
+   "Shinya Sakuma",
+   "Takanori Iino",
+   "Fumihito Arai",
+   "Taichiro Endo",
+   "Yasuhiro Fujiwaki",
+   "others"
+  ],
+  "venue": "Cell",
+  "venue_short": "Cell",
+  "details": "vol. 175, no. 1, pp. 266–276",
+  "note": "",
+  "year": 2018,
+  "url": ""
+ },
+ {
+  "key": "DBLP:journals/neco/WimalawarneYM18",
+  "type": "journal",
+  "title": "Convex Coupled Matrix and Tensor Completion",
+  "authors": [
+   "Kishan Wimalawarne",
+   "Makoto Yamada",
+   "Hiroshi Mamitsuka"
+  ],
+  "venue": "Neural Comput.",
+  "venue_short": "Neural Comput.",
+  "details": "vol. 30, no. 11",
+  "note": "",
+  "year": 2018,
+  "url": "https://doi.org/10.1162/neco\\_a_01123"
+ },
+ {
+  "key": "DBLP:journals/tkde/YamadaTLHSSOYMS18",
+  "type": "journal",
+  "title": "Ultra High-Dimensional Nonlinear Feature Selection for Big Biological Data",
+  "authors": [
+   "Makoto Yamada",
+   "Jiliang Tang",
+   "Jose Lugo-Martinez",
+   "Ermin Hodzic",
+   "Raunak Shrestha",
+   "Avishek Saha",
+   "Hua Ouyang",
+   "Dawei Yin",
+   "Hiroshi Mamitsuka",
+   "Süleyman Cenk Sahinalp",
+   "Predrag Radivojac",
+   "Filippo Menczer",
+   "Yi Chang"
+  ],
+  "venue": "IEEE Trans. Knowl. Data Eng.",
+  "venue_short": "IEEE TKDE",
+  "details": "vol. 30, no. 7, pp. 1352–1365",
+  "note": "",
+  "year": 2018,
+  "url": "https://doi.org/10.1109/TKDE.2018.2789451"
+ },
+ {
+  "key": "DBLP:journals/tweb/WangYJWYCM18",
+  "type": "journal",
+  "title": "Optimizing Whole-Page Presentation for Web Search",
+  "authors": [
+   "Yue Wang",
+   "Dawei Yin",
+   "Luo Jie",
+   "Pengyuan Wang",
+   "Makoto Yamada",
+   "Yi Chang",
+   "Qiaozhu Mei"
+  ],
+  "venue": "ACM Trans. Web",
+  "venue_short": "ACM TWEB",
+  "details": "vol. 12, no. 3, pp. 19:1–19:25",
+  "note": "",
+  "year": 2018,
+  "url": "https://doi.org/10.1145/3204461"
+ },
+ {
+  "key": "DBLP:conf/aistats/YamadaUFT18",
+  "type": "conference",
+  "title": "Post Selection Inference with Kernels",
+  "authors": [
+   "Makoto Yamada",
+   "Yuta Umezu",
+   "Kenji Fukumizu",
+   "Ichiro Takeuchi"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2018,
+  "url": "http://proceedings.mlr.press/v84/yamada18a.html"
+ },
+ {
+  "key": "DBLP:conf/emnlp/MukherjeeYH18",
+  "type": "conference",
+  "title": "Learning Unsupervised Word Translations Without Adversaries",
+  "authors": [
+   "Tanmoy Mukherjee",
+   "Makoto Yamada",
+   "Timothy M. Hospedales"
+  ],
+  "venue": "EMNLP",
+  "venue_short": "EMNLP",
+  "details": "",
+  "note": "",
+  "year": 2018,
+  "url": "https://doi.org/10.18653/v1/d18-1063"
+ },
+ {
+  "key": "DBLP:conf/nips/LeY18",
+  "type": "conference",
+  "title": "Persistence Fisher Kernel: A Riemannian Manifold Kernel for Persistence Diagrams",
+  "authors": [
+   "Tam Le",
+   "Makoto Yamada"
+  ],
+  "venue": "NeurIPS",
+  "venue_short": "NeurIPS",
+  "details": "",
+  "note": "",
+  "year": 2018,
+  "url": "https://proceedings.neurips.cc/paper/2018/hash/959ab9a0695c467e7caf75431a872e5c-Abstract.html"
+ },
+ {
+  "key": "DBLP:conf/aistats/YamadaTISK17",
+  "type": "conference",
+  "title": "Localized Lasso for High-Dimensional Regression",
+  "authors": [
+   "Makoto Yamada",
+   "Koh Takeuchi",
+   "Tomoharu Iwata",
+   "John Shawe-Taylor",
+   "Samuel Kaski"
+  ],
+  "venue": "AISTATS",
+  "venue_short": "AISTATS",
+  "details": "",
+  "note": "",
+  "year": 2017,
+  "url": "http://proceedings.mlr.press/v54/yamada17a.html"
+ },
+ {
+  "key": "DBLP:conf/kdd/YamadaLGCWKKMC17",
+  "type": "conference",
+  "title": "Convex Factorization Machine for Toxicogenomics Prediction",
+  "authors": [
+   "Makoto Yamada",
+   "Wenzhao Lian",
+   "Amit Goyal",
+   "Jianhui Chen",
+   "Kishan Wimalawarne",
+   "Suleiman A. Khan",
+   "Samuel Kaski",
+   "Hiroshi Mamitsuka",
+   "Yi Chang"
+  ],
+  "venue": "KDD",
+  "venue_short": "KDD",
+  "details": "",
+  "note": "",
+  "year": 2017,
+  "url": "https://doi.org/10.1145/3097983.3098103"
+ }
+]

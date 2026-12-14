@@ -1,0 +1,62 @@
+title: Machine Learning and Data Science Unit
+short_title: OIST MLDS
+description: >-
+  The Machine Learning and Data Science (MLDS) Unit at the Okinawa Institute of
+  Science and Technology (OIST) develops fundamental machine learning algorithms
+  and uses them to solve important scientific problems.
+email: mlds (at) oist.jp
+lang: en
+
+# While served at https://oist.github.io/mlds/ keep baseurl "/mlds".
+# After switching to a custom domain (e.g. oist.mlds.jp), set url to that
+# domain and baseurl to "".
+url: "https://oist.github.io"
+baseurl: "/mlds"
+
+# Keep the old WordPress post URLs (e.g. /2025/01/23/five-papers-accepted-by-iclr2025/)
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+navigation:
+  - { title: About, url: / }
+  - { title: News, url: /news/ }
+  - { title: Members, url: /members/ }
+  - { title: Publications, url: /publication/ }
+  - { title: Join us, url: /join-us/ }
+  - { title: Contact, url: /contact/ }
+
+# Names highlighted in the publication list (current and former unit members).
+highlight_authors:
+  - Makoto Yamada
+  - Mohammad Sabokrou
+  - Yao-Hung Hubert Tsai
+  - Kaoru Otsuka
+  - Cléa Laouar
+  - Ayoub Rhim
+  - Mohammad Taha Fakharian
+  - Haruka Eshima
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+include:
+  - _bibliography
+
+exclude:
+  - README.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .github/

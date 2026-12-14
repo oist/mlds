@@ -1,0 +1,103 @@
+# Visitors and alumni, shown on /members/.
+# Each person: name, note (affiliation / period / current position), optional url.
+
+visitors_current:
+  - { name: Felix Dedek, note: "M.S. student, MVA, Paris-Saclay, France" }
+  - { name: Maxim Meyer, note: "Ph.D. student, NUS, Singapore" }
+  - { name: Aditya Sarkar, note: "Ph.D. student, University of Maryland" }
+  - { name: Jiaqi Pu, note: "M.S. student, University of Oxford" }
+
+alumni:
+  - group: Postdoc / Research Scientist / Assistant Professor
+    people:
+      - { name: Han Bao, url: "https://hermite.jp/", note: "Hakubi fellow, 2022–2023, Kyoto University; now Associate Prof. at the Institute of Statistical Mathematics" }
+      - { name: Marco Fiorucci, url: "https://www.iit.it/people-details/-/people/marco-fiorucci", note: "Marie-Curie Fellow, 2022, Istituto Italiano di Tecnologia; now Assistant Prof. at the University of Padua" }
+      - { name: Peter Naylor, url: "https://peterjacknaylor.github.io/", note: "Postdoc, RIKEN, 2021–2023; now Postdoc at the European Space Agency" }
+      - { name: Héctor Climente, url: "https://hclimente.eu/", note: "SPDR, RIKEN, 2019–2023; now Senior Data Scientist, Novo Nordisk Research Centre Oxford" }
+      - { name: Dinesh Singh, url: "https://sites.google.com/site/dineshsinghindian/", note: "Postdoc, RIKEN, 2018–2022; now Assistant Prof. at IIT Mandi" }
+      - { name: Tam Le, url: "https://tamle-ml.github.io/", note: "Research Scientist, RIKEN, 2017–2022; now Assistant Prof. at the Institute of Statistical Mathematics" }
+      - { name: Jun Lu, note: "Technical Staff, 2018" }
+
+  - group: Visitors
+    people:
+      - { name: Han Zhao, url: "https://hanzhaoml.github.io/", note: "UIUC" }
+      - { name: Florian Yger, url: "https://scholar.google.com/citations?user=NF_1_38AAAAJ&hl=en", note: "PSL-Université Paris-Dauphine, LAMSADE/MILES, PRAIRIE" }
+      - { name: Deborah Sulem, url: "https://dsulem.github.io/", note: "Universitat Pompeu Fabra" }
+
+  - group: Rotation students (OIST)
+    people:
+      - { name: Bakhytzhan Akdavletov, note: "Sep 2023 – Dec 2023" }
+      - { name: Terezie Sedlinska, note: "May 2023 – Sep 2023" }
+
+  - group: Students / part-time students / visiting students
+    people:
+      - { name: Eiji Miyamoto, note: "OIST; until June 2026" }
+      - { name: Yuki Takezawa, url: "https://yukitakezawa.github.io/", note: "Ph.D. student, Kyoto University; until March 2026" }
+      - { name: Ryoma Sato, url: "https://joisino.net/en/", note: "Ph.D. student, Kyoto University; until March 2024" }
+      - { name: Sho Otao, url: "https://shou9.github.io/", note: "M.S. student, Kyoto University; until March 2024" }
+      - { name: Weijie Liu, note: "Visiting student, Zhejiang University; Oct 2022 – Oct 2023" }
+      - { name: Shonosuke Harada, url: "https://sites.google.com/view/shonosukeharada/", note: "Part-time student, RIKEN AIP; until March 2023" }
+      - { name: Issei Kubota, note: "Master student, Kyoto University; until March 2023" }
+      - { name: Ayato Toyokuni, note: "Master student, Kyoto University; until March 2022" }
+      - { name: Akito Seki, note: "Master student, Kyoto University; until September 2021" }
+      - { name: Yuki Tomimura, note: "Undergraduate student, Kyoto University; until September 2021" }
+      - { name: Kosuke Morita, note: "Undergraduate student, Kyoto University; until March 2021" }
+      - { name: Kanata Satake, note: "Master student, Kyoto University; until March 2021" }
+      - { name: Tatsuya Shiraishi, note: "Master student, Kyoto University; until March 2021" }
+      - { name: Noeru Suzuki, note: "Undergraduate student, Kyoto University; until March 2019" }
+
+  - group: Interns
+    people:
+      - { name: Felix Chavelli, note: "Ph.D. student, INRIA" }
+      - { name: Klea Ziu, note: "Ph.D. student, MBZUAI" }
+      - { name: Keyu Wang, note: "B.S. student, McGill University" }
+      - { name: Vedant Dave, note: "Ph.D. student, Montanuniversität Leoben, Austria" }
+      - { name: Antoine Gilson, note: "M.S. student, ENSAE Paris" }
+      - { name: Remi Surat, note: "M.S. student, ENSAE Paris" }
+      - { name: Mohammed-Yassine Habibi, note: "MVA, ENS Paris-Saclay, France" }
+      - { name: Pavlo Shkuropatskyi, note: "B.S. student, University of Cambridge" }
+      - { name: Gabriele Pedroni, note: "M.S. student, Politecnico di Milano" }
+      - { name: Ayoub Rhim, note: "M.S. student, École des Ponts ParisTech" }
+      - { name: Alireza Salehi, note: "M.S. student, University of Tehran" }
+      - { name: Jose Restom, note: "Ph.D. student, MBZUAI" }
+      - { name: Guillaume Henon, note: "M.S. student, École des Ponts ParisTech" }
+      - { name: Rahul Steiger, note: "M.S. student, ETH" }
+      - { name: Weiqiu You, note: "Ph.D. student, University of Pennsylvania" }
+      - { name: Cindy Zheng, note: "Ph.D. student, UIUC" }
+      - { name: Kenta Vert, note: "M.S. student, École Polytechnique" }
+      - { name: Daniel Yang, note: "B.S. student, ETH" }
+      - { name: Satoki Ishikawa, url: "https://riverstone496.github.io/", note: "M.S. student, Tokyo Institute of Technology" }
+      - { name: Kira Dusterwald, note: "Ph.D. student, University College London" }
+      - { name: Naghmeh Jamali, note: "M.S. student, IPM" }
+      - { name: Marianne Abemgnigni Njifon, url: "https://anmarianne.github.io/", note: "Ph.D. student, University of Göttingen" }
+      - { name: Laura Medinilla, note: "Ph.D. student, KAUST" }
+      - { name: Guillaume Houry, note: "M.S. student, Université Paris-Saclay, Corps des Mines" }
+      - { name: Solale Mohammadi, note: "B.S. student, Sharif University of Technology" }
+      - { name: Parsa Hosseini, note: "B.S. student, Sharif University of Technology" }
+      - { name: Yuxuan Wang, url: "https://wanyu42.github.io/", note: "Ph.D. student, Michigan State University" }
+      - { name: Pengfei He, url: "https://pengfeihepower.github.io/", note: "Ph.D. student, Michigan State University" }
+      - { name: Haoyu Han, url: "https://cse.msu.edu/~hanhaoy1/", note: "Ph.D. student, Michigan State University" }
+      - { name: Cléa Laouar, note: "M.S. student, ENSAE" }
+      - { name: Tobias Freidling, url: "https://tobias-freidling.onrender.com/", note: "Ph.D. student, University of Cambridge" }
+      - { name: Mathis Petrovich, url: "https://mathis.petrovich.fr/", note: "Ph.D. student, École des Ponts ParisTech" }
+      - { name: Chao Liang, note: "Ph.D. student, Zhejiang University" }
+      - { name: Shaoshen Wang, note: "Ph.D. student, UTS" }
+      - { name: Jenning Lim, url: "https://uk.linkedin.com/in/jenning-lim-619250140", note: "Ph.D. student, University of Warwick" }
+      - { name: Hirofumi Ohta, url: "https://sites.google.com/site/hohtastats/", note: "Ph.D. student, Rutgers University" }
+      - { name: Yanbin Liu, url: "https://csyanbin.github.io/", note: "Ph.D. student, UTS" }
+      - { name: Qiang Huang, url: "https://scholar.google.com/citations?user=c1-xI1QAAAAJ&hl=en", note: "Ph.D. student, Jilin University" }
+      - { name: Ankesh Gupta, note: "Undergraduate student, IIT Delhi" }
+      - { name: Hector Climente Gonzalez, note: "Ph.D. student, Mines ParisTech" }
+      - { name: Ziyin Liu, url: "http://cat.phys.s.u-tokyo.ac.jp/~zliu/", note: "Ph.D. student, University of Tokyo" }
+      - { name: Rui Zhang, note: "Ph.D. student, Georgia Tech" }
+      - { name: Liyan Xie, url: "https://sds.cuhk.edu.cn/en/teacher/430", note: "Ph.D. student, Georgia Tech" }
+      - { name: Yu Saito, url: "https://www.yusaito.com/", note: "Ph.D. student, University of Tokyo" }
+      - { name: Tasuku Ono, note: "B.S. student, Harvard University" }
+      - { name: Nataliya Polyakovska, note: "Undergraduate student, Kharkiv National University" }
+      - { name: Tanmoy Mukherjee, note: "Ph.D. student, University of Edinburgh" }
+      - { name: Denny Wu, url: "https://www.cs.toronto.edu/~dennywu/", note: "Ph.D. student, University of Toronto" }
+      - { name: Junning Gao, note: "Ph.D. student, Fudan University" }
+      - { name: Wenzhao Lian, note: "Ph.D. student, Duke University" }
+      - { name: Nurjahan Begum, note: "Ph.D. student, University of California Riverside" }
+      - { name: Suriya Gunasekar, url: "http://sgunasekar.github.io/", note: "Ph.D. student, University of Texas at Austin" }
+      - { name: Alejandro Marcos Alvarez, url: "https://scholar.google.be/citations?user=ifWYPu8AAAAJ&hl=fr", note: "Ph.D. student, Université de Liège" }

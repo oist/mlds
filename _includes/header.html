@@ -1,0 +1,20 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/logos/favicon-192.png' | relative_url }}" alt="" width="36" height="36">
+      <span class="brand-text"><strong>{{ site.short_title }}</strong><small>{{ site.title }}</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      {% for item in site.navigation %}
+        {% assign active = false %}
+        {% if item.url == '/' %}{% if page.url == '/' %}{% assign active = true %}{% endif %}
+        {% elsif page.url contains item.url %}{% assign active = true %}
+        {% elsif item.url == '/news/' and page.layout == 'post' %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
