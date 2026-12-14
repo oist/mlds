@@ -1,5 +1,24 @@
 [
  {
+  "key": "yamada2026phijepa",
+  "type": "preprint",
+  "title": "PhiJEPA: Denoising Latent Predictions for Visual Representation Learning",
+  "authors": [
+   "Makoto Yamada",
+   "Yao-Hung Hubert Tsai"
+  ],
+  "venue": "arXiv preprint arXiv:2611.27516",
+  "venue_short": "arXiv",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.27516",
+  "projects": [
+   "jepa",
+   "world-models"
+  ]
+ },
+ {
   "key": "zeng2026task",
   "type": "journal",
   "title": "Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic",

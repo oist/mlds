@@ -17,4 +17,6 @@ Most self-supervised methods either reconstruct the input (pixels, tokens) or co
 
 ### Our approach
 
-We combine theory and experiments. Our earlier work on **PhiNets** (ICLR 2025) proposed a brain-inspired non-contrastive learner based on the temporal prediction hypothesis, which is closely related to JEPA, and we build on it toward models that learn useful representations from large amounts of unlabeled data, including video and time series.
+We combine theory and experiments. Our earlier work on **PhiNets** (ICLR 2025) proposed a brain-inspired non-contrastive learner based on the temporal prediction hypothesis, which is closely related to JEPA.
+
+**PhiJEPA** (arXiv 2026) brings PhiNet's two-stage prediction to masked Transformers: from sparse, photometrically corrupted context, a Transformer block predicts the hidden tokens of an independently corrupted teacher view, and a token-wise MLP then maps these predictions to clean teacher tokens. Pre-trained on ImageNet-1K, PhiJEPA reaches 69.3 mIoU on linear PASCAL VOC segmentation — higher than the I-JEPA and DSeq-JEPA checkpoints we evaluated — with 25% fewer training FLOPs than I-JEPA. Its pre-training predictor, which JEPAs usually discard, can also be reused to complete occluded parts of a scene, which makes it useful for [world models]({{ '/projects/world-models/' | relative_url }}).

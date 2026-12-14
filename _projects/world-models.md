@@ -18,3 +18,5 @@ A **world model** is a learned model of how an environment changes over time and
 ### Our approach
 
 We see world models as the natural next step from representation learning: once a model has a good representation of the present, it can learn to predict how that representation evolves. We study this in settings ranging from reinforcement learning to scientific time series, where accurate and interpretable forecasts matter.
+
+For example, in **PhiJEPA** (arXiv 2026) we use our JEPA encoder as the frozen backbone of a world model (DINO-WM) on the PushT manipulation task, and reuse its pre-training predictor to fill in occluded parts of the scene without fine-tuning. Under simultaneous object occlusion and blur, this raises open-loop planning success from 33% to 65%.

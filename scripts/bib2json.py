@@ -56,6 +56,8 @@ SHORT_VENUES = {
 
 
 def short_venue(venue: str) -> str:
+    if "arxiv" in venue.lower():
+        return "arXiv"
     if venue in SHORT_VENUES:
         return SHORT_VENUES[venue]
     if len(venue) <= 16:
@@ -139,7 +141,7 @@ def main():
     entries = parse(BIB.read_text(encoding="utf-8"))
     pubs = []
     for order, (kind, key, f) in enumerate(entries):
-        venue = f.get("booktitle") or f.get("journal") or f.get("publisher") or ""
+        venue = f.get("booktitle") or f.get("journal") or f.get("howpublished") or f.get("publisher") or ""
         doi = delatex(f.get("doi", ""))
         url = delatex(f.get("url", "")) or (f"https://doi.org/{doi}" if doi else "")
         details = []
@@ -151,7 +153,8 @@ def main():
             details.append(f"pp. {delatex(f['pages'])}")
         pubs.append({
             "key": key,
-            "type": "journal" if kind == "article" else "conference",
+            "type": ("preprint" if kind in ("misc", "unpublished") or "arxiv" in venue.lower()
+                     else "journal" if kind == "article" else "conference"),
             "title": delatex(f.get("title", "")).rstrip("."),
             "authors": authors(f.get("author", "")),
             "venue": delatex(venue),

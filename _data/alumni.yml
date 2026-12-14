@@ -1,11 +1,9 @@
 # Visitors and alumni, shown on /members/.
 # Each person: name, note (affiliation / period / current position), optional url.
 
-visitors_current:
-  - { name: Felix Dedek, note: "M.S. student, MVA, Paris-Saclay, France" }
-  - { name: Maxim Meyer, note: "Ph.D. student, NUS, Singapore" }
-  - { name: Aditya Sarkar, note: "Ph.D. student, University of Maryland" }
-  - { name: Jiaqi Pu, note: "M.S. student, University of Oxford" }
+# Current interns and visitors (the section is hidden while this list is empty).
+# Move people to "Interns" under alumni when they finish.
+visitors_current: []
 
 alumni:
   - group: Postdoc / Research Scientist / Assistant Professor
@@ -48,6 +46,10 @@ alumni:
 
   - group: Interns
     people:
+      - { name: Felix Dedek, note: "M.S. student, MVA, Paris-Saclay, France" }
+      - { name: Maxim Meyer, note: "Ph.D. student, NUS, Singapore" }
+      - { name: Aditya Sarkar, note: "Ph.D. student, University of Maryland" }
+      - { name: Jiaqi Pu, note: "M.S. student, University of Oxford" }
       - { name: Felix Chavelli, note: "Ph.D. student, INRIA" }
       - { name: Klea Ziu, note: "Ph.D. student, MBZUAI" }
       - { name: Keyu Wang, note: "B.S. student, McGill University" }

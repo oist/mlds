@@ -11,12 +11,14 @@ permalink: /members/
 </ul>
 {% endfor %}
 
+{% if site.data.alumni.visitors_current.size > 0 %}
 <h2>Current interns and visitors</h2>
 <ul class="plain-list">
   {% for p in site.data.alumni.visitors_current %}
   <li>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %} <span>{{ p.note }}</span></li>
   {% endfor %}
 </ul>
+{% endif %}
 
 <h2>Alumni</h2>
 {% for g in site.data.alumni.alumni %}
