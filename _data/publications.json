@@ -1,5 +1,27 @@
 [
  {
+  "key": "salehi2026crane",
+  "type": "conference",
+  "title": "Crane: Context-Guided Prompt Learning and Attention Refinement for Zero-Shot Anomaly Detection",
+  "authors": [
+   "Alireza Salehi",
+   "Mohammadreza Salehi",
+   "Reshad Hosseini",
+   "Cees G. M. Snoek",
+   "Makoto Yamada",
+   "Mohammad Sabokrou"
+  ],
+  "venue": "BMVC",
+  "venue_short": "BMVC",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2504.11055",
+  "projects": [
+   "trustworthy-ml"
+  ]
+ },
+ {
   "key": "yamada2026phijepa",
   "type": "preprint",
   "title": "PhiJEPA: Denoising Latent Predictions for Visual Representation Learning",
