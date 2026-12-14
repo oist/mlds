@@ -24,6 +24,7 @@ alumni:
 
   - group: Rotation students (OIST)
     people:
+      - { name: Hiroshi Nonaka, note: "Sep 2026 – Dec 2026" }
       - { name: Bakhytzhan Akdavletov, note: "Sep 2023 – Dec 2023" }
       - { name: Terezie Sedlinska, note: "May 2023 – Sep 2023" }
 
