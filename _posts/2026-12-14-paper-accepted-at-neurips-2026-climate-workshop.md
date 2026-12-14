@@ -1,9 +1,9 @@
 ---
-title: "Cléa presented an oral paper at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning!"
+title: "Cléa’s paper accepted as an oral at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning!"
 date: 2026-12-14 09:00:00 +0900
 categories: [Accepted papers]
 ---
-Cléa presented the following paper as an oral presentation at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning. Congratulations, Cléa!
+Cléa’s paper has been accepted at the NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning, and was presented as an oral! Congratulations, Cléa!
 
 - Cléa Laouar & Makoto Yamada. **[When Context Matters: State-Correction Forecasting for Tropical Cyclone Intensity](https://openreview.net/forum?id=SfYsk24Jqm).** In *NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning* (oral).
 
