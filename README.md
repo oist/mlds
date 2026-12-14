@@ -52,12 +52,10 @@ bundle exec jekyll serve --baseurl ""
 
 ## Publishing and the domain
 
-1. In the repository on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. The site is then served at `https://oist.github.io/mlds/`.
-3. To serve it at a custom domain (e.g. `oist.mlds.jp`) instead:
-   set the domain in **Settings → Pages → Custom domain**, point the DNS record
-   (CNAME to `oist.github.io`) at GitHub, and in `_config.yml` set
-   `url: "https://oist.mlds.jp"` and `baseurl: ""`.
+The site is served at <https://oist.mlds.jp/> by GitHub Pages
+(**Settings → Pages → Source: GitHub Actions**, custom domain `oist.mlds.jp`).
+DNS for `mlds.jp` is managed at Muumuu Domain: `oist` is a CNAME to `oist.github.io`.
+`_config.yml` has `url: "https://oist.mlds.jp"` and `baseurl: ""` to match.
 
 Old WordPress URLs are preserved: posts keep `/:year/:month/:day/:slug/`, and the
 pages keep `/members/`, `/publication/`, `/join-us/` and `/contact/`.

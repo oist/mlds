@@ -7,11 +7,11 @@ description: >-
 email: mlds (at) oist.jp
 lang: en
 
-# While served at https://oist.github.io/mlds/ keep baseurl "/mlds".
-# After switching to a custom domain (e.g. oist.mlds.jp), set url to that
-# domain and baseurl to "".
-url: "https://oist.github.io"
-baseurl: "/mlds"
+# Served at the custom domain https://oist.mlds.jp/ (GitHub Pages).
+# If the site is ever served from https://oist.github.io/mlds/ instead,
+# set url to "https://oist.github.io" and baseurl to "/mlds".
+url: "https://oist.mlds.jp"
+baseurl: ""
 
 # Keep the old WordPress post URLs (e.g. /2025/01/23/five-papers-accepted-by-iclr2025/)
 permalink: /:year/:month/:day/:title/
