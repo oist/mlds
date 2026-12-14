@@ -52,6 +52,21 @@
   "url": ""
  },
  {
+  "key": "laouar2026neuripsworkshop",
+  "type": "conference",
+  "title": "When Context Matters: State-Correction Forecasting for Tropical Cyclone Intensity",
+  "authors": [
+   "Cléa Laouar",
+   "Makoto Yamada"
+  ],
+  "venue": "NeurIPS Workshop on Tackling Climate Change with Machine Learning",
+  "venue_short": "NeurIPS Workshop",
+  "details": "",
+  "note": "Oral",
+  "year": 2026,
+  "url": "https://openreview.net/forum?id=SfYsk24Jqm"
+ },
+ {
   "key": "smrmr2026",
   "type": "journal",
   "title": "Sparse Minimum Redundancy Maximum Relevance for Feature Selection",

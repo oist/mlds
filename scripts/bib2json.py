@@ -48,6 +48,7 @@ SHORT_VENUES = {
     "Knowledge-Based Systems": "KBS",
     "Neural Comput.": "Neural Comput.",
     "ICML HiLD workshop": "ICML Workshop",
+    "NeurIPS Workshop on Tackling Climate Change with Machine Learning": "NeurIPS Workshop",
 }
 
 

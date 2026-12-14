@@ -9,11 +9,6 @@
       topic: Representation Learning
       photo: makoto-yamada.jpg
       url: https://groups.oist.jp/mlds/makoto-yamada
-    - name: Mohammad Sabokrou
-      role: Visiting Researcher
-      topic: Trustworthy ML
-      photo: mohammad-sabokrou.jpg
-      url: https://sabokrou.github.io/
     - name: Yao-Hung Hubert Tsai
       role: Researcher
       topic: Deep Learning
@@ -50,6 +45,14 @@
       topic: Deep Learning Theory
       photo: haruka-eshima.jpg
       url: https://hw581.github.io/
+
+- group: Visiting Researchers
+  people:
+    - name: Mohammad Sabokrou
+      role: Visiting Researcher
+      topic: Trustworthy ML
+      photo: mohammad-sabokrou.jpg
+      url: https://sabokrou.github.io/
 
 - group: Administration
   people:
