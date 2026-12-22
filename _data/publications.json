@@ -1,5 +1,27 @@
 [
  {
+  "key": "li2027mojepa",
+  "type": "conference",
+  "title": "MoJEPA: Joint-Embedding Predictive Learning for Dynamic Graphs with Discrete Morse Theory",
+  "authors": [
+   "Hao Li",
+   "Jennifer Rozenblit",
+   "Yuzhou Chen",
+   "Makoto Yamada",
+   "Hao Jiang",
+   "Yulia Gel"
+  ],
+  "venue": "ICLR",
+  "venue_short": "ICLR",
+  "details": "",
+  "note": "",
+  "year": 2027,
+  "url": "https://openreview.net/forum?id=QVudSYUo68",
+  "projects": [
+   "jepa"
+  ]
+ },
+ {
   "key": "salehi2026crane",
   "type": "conference",
   "title": "Crane: Context-Guided Prompt Learning and Attention Refinement for Zero-Shot Anomaly Detection",
