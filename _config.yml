@@ -15,6 +15,7 @@ baseurl: ""
 
 # Keep the old WordPress post URLs (e.g. /2025/01/23/five-papers-accepted-by-iclr2025/)
 permalink: /:year/:month/:day/:title/
+timezone: Asia/Tokyo  # post dates and URLs use Japan time (the GitHub build runs in UTC)
 
 markdown: kramdown
 kramdown:
