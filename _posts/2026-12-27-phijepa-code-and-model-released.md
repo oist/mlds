@@ -1,0 +1,12 @@
+---
+title: "PhiJEPA code and pre-trained model released!"
+date: 2026-12-27 10:00:00 +0900
+categories: [Release]
+---
+We have released the code and a pre-trained model for **PhiJEPA**!
+
+- Code: [github.com/oist/PhiJEPA](https://github.com/oist/PhiJEPA)
+- Pre-trained ViT-H/16 model: [huggingface.co/OIST-MLDS-Unit/phijepa-vith16](https://huggingface.co/OIST-MLDS-Unit/phijepa-vith16)
+- Paper: Makoto Yamada & Yao-Hung Hubert Tsai. **[PhiJEPA: Denoising Latent Predictions for Visual Representation Learning](https://arxiv.org/abs/2611.27516).** arXiv preprint arXiv:2611.27516, 2026.
+
+PhiJEPA is a [joint-embedding predictive architecture (JEPA)]({{ '/projects/jepa/' | relative_url }}) that brings the two-stage prediction of PhiNets to masked Transformers. Pre-trained on ImageNet-1K, it reaches 69.3 mIoU on linear PASCAL VOC segmentation with 25% fewer training FLOPs than I-JEPA, and its pre-training predictor can be reused to complete occluded parts of a scene for [world models]({{ '/projects/world-models/' | relative_url }}).

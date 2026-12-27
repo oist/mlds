@@ -20,3 +20,5 @@ permalink: /ja/projects/jepa/
 理論と実験を組み合わせて研究しています。これまでの研究 **PhiNets**（ICLR 2025）では、時間的予測仮説に基づく脳に着想を得た非対照学習の手法を提案しました。これは JEPA と密接に関係しています。
 
 **PhiJEPA**（arXiv 2026）は、PhiNet の2段階の予測をマスク付き Transformer に持ち込んだ手法です。まばらで画質を劣化させた文脈から、Transformer ブロックが独立に劣化させた教師ビューの隠れたトークンを予測し、トークンごとの MLP がその予測をきれいな教師トークンに写します。ImageNet-1K で事前学習した PhiJEPA は、PASCAL VOC の線形セグメンテーションで 69.3 mIoU を達成し、評価した I-JEPA や DSeq-JEPA のチェックポイントを上回りました。しかも学習の計算量は I-JEPA より 25% 少なくて済みます。さらに、通常の JEPA では捨ててしまう事前学習の予測器を、場面の隠れた部分の補完に再利用できるため、[世界モデル]({{ '/ja/projects/world-models/' | relative_url }})にも役立ちます。
+
+コードと事前学習済みの ViT-H/16 モデルを公開しています：[コード（GitHub）](https://github.com/oist/PhiJEPA) · [モデル（Hugging Face）](https://huggingface.co/OIST-MLDS-Unit/phijepa-vith16) · [論文（arXiv）](https://arxiv.org/abs/2611.27516)
