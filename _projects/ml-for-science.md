@@ -16,6 +16,6 @@ OIST is an interdisciplinary institute that is very strong in the natural scienc
 
 ### Our approach
 
-We develop methods that are accurate *and* interpretable, so that scientists can trust and audit them. Examples include nonlinear feature selection for ultra-high-dimensional biological data (HSIC Lasso and its extensions), sparse minimum-redundancy maximum-relevance feature selection, and state-correction forecasting for tropical cyclone intensity (NeurIPS 2026 workshop, oral).
+We develop methods that are accurate *and* interpretable, so that scientists can trust and audit them. Examples include nonlinear feature selection for ultra-high-dimensional biological data (HSIC Lasso and its extensions), sparse minimum-redundancy maximum-relevance feature selection, and state-correction forecasting for tropical cyclone intensity (NeurIPS 2026 workshop, oral). In follow-up work (arXiv 2026), we study how to read such forecasts as a pressure-history term plus a context correction: the split is not unique, so we adopt a canonical decomposition that removes the part of the correction predictable from pressure history alone, leaving every forecast unchanged.
 
 **Interested in collaborating?** If you are at OIST and have data or a scientific question where machine learning could help, please [get in touch]({{ '/contact/' | relative_url }}).

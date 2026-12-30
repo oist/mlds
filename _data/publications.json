@@ -123,6 +123,24 @@
   ]
  },
  {
+  "key": "laouar2026anchoring",
+  "type": "preprint",
+  "title": "How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting",
+  "authors": [
+   "Cléa Laouar",
+   "Makoto Yamada"
+  ],
+  "venue": "arXiv preprint arXiv:2612.06773",
+  "venue_short": "arXiv",
+  "details": "",
+  "note": "",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2612.06773",
+  "projects": [
+   "ml-for-science"
+  ]
+ },
+ {
   "key": "laouar2026neuripsworkshop",
   "type": "conference",
   "title": "When Context Matters: State-Correction Forecasting for Tropical Cyclone Intensity",
