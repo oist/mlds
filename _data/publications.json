@@ -46,9 +46,10 @@
  {
   "key": "yamada2026phijepa",
   "type": "preprint",
-  "title": "PhiJEPA: Denoising Latent Predictions for Visual Representation Learning",
+  "title": "PhiJEPA: Robust Visual Representations for World Models via Denoising Latent Predictions",
   "authors": [
    "Makoto Yamada",
+   "Ayoub Rhim",
    "Yao-Hung Hubert Tsai"
   ],
   "venue": "arXiv preprint arXiv:2611.27516",
